@@ -1,0 +1,132 @@
+MAP:MAPNAME
+"[COR]A08·盟3·加莱·盾与矛" 
+END
+
+
+NAME:PlayerPoweralliedeclipseskill1
+"超时空加速粒子"
+END
+
+TYPE:PlayerPoweralliedeclipseskill1
+"范围增益"
+END
+
+DESC:PlayerPoweralliedeclipseskill1
+"将加速粒子附着于范围内的盟军部队表面，他们的的时间流逝将会加快，增加攻速和移速和生产速度。"
+END
+
+NAME:PlayerPoweralliedeclipseskill2
+"引力奇点"
+END
+
+TYPE:PlayerPoweralliedeclipseskill2
+"范围控制"
+END
+
+DESC:PlayerPoweralliedeclipseskill2
+"创造一个引力场将敌人吸引到中心。"
+END
+
+MISSIONOBJ:MOVE
+" 夺取高地一座重型火炮的控制权"
+END
+
+MISSIONOBJ:CAPTURE
+" 潜入苏军供电调度中心"
+END
+
+
+MISSIONOBJ:REINFORCE
+" 击败苏军舰队"
+END
+
+
+MISSIONOBJ:ATTACK
+" 摧毁苏军高级将领指挥所" 
+END
+
+MISSIONOBJ:CAPTUREREIN
+"用无人驾驶芯片激活被苏军缴获的载具"
+END
+
+SUBTITLE:EVA1
+"[0.0: 5.0]苏军的沿岸火炮的强大火力让我们的进攻部队难以登陆。[5.0: 11.0]我们将在苏军后方空降特工谭雅，潜入他们的基地后方瘫痪苏军的防线。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 3.0]我们的间谍已经在此等待多时了。[3.0: 10.0]请派他们潜入苏军的电力调度大楼，切断沿岸大炮的电力供给。"
+END
+
+SUBTITLE:A04EVA_BUFF
+"[0.0: 4.0]我们的技术部门开发出了最新的战场支援系统，[3.0: 10.0]现在你可以使用快捷键来使用这些支援技能。"
+END
+
+MISSIONOBJ:BUILD_EXPLOREBASE
+"利用超时空互换在敌人后方建立前哨基地突破封锁"
+END
+
+SCRIPT: BUILD_EXPLOREBASE
+"可以利用超时空互换协议，在AI队友单位传送时使用建立分基地，两面夹击敌人的部队"
+END
+
+SCRIPT: GETREIN1
+"启动载具1"
+END
+
+SCRIPT: GETREIN2
+"启动载具2"
+END
+
+SCRIPT: OCUUPYHIGHGROUND
+"占领高地"
+END
+
+SCRIPT: BEGINBUILD
+"正面登陆"
+END
+
+SCRIPT: SWAPBEHIND
+"背面进攻"
+END
+
+SCRIPT: DESTORYONETARGET
+"摧毁一个目标"
+END
+
+//TANYA
+
+Name:PlayerPowerTimeNovaNova
+		"时停腰带"
+	End
+	
+	Desc:PlayerPowerTimeNovaNova
+		"引发小型时停，把周围的敌人全部变成活靶子。"
+	End
+	
+	Type:PlayerPowerTimeNovaNova
+		"时停目标"
+	End
+
+Name:CryoBomb
+		"冰冻手雷"
+	End
+	
+	Desc:CryoBomb
+		"扔出可以瞬间冻结敌人的高科技手雷。"
+	End
+	
+	Type:CryoBomb
+		"冰冻目标"
+	End
+
+Name:Cycromisslebeam
+		"急冻射线"
+	End
+	
+	Desc:Cycromisslebeam
+		"发射出能急剧降低目标范围内温度的射线，甚至可以改变海水密度使得潜艇上浮。"
+	End
+	
+	Type:Cycromisslebeam
+		"冰冻目标"
+	End

@@ -1,0 +1,222 @@
+MAP:MAPNAME
+"[COR]A01·帝1·神罗研究所·苏醒" 
+END
+
+
+// yuriko
+	
+	Name:yuriko
+		"纳米百合子"
+	End
+	
+	Desc:yuriko
+		"百合子的复制体，由纳米技术合成，无比强大但也毫无人性只知道复仇与杀戮而及其残暴。"
+	End
+	
+	Type:yuriko
+		"英雄单位/毁灭者单位"
+	End
+	
+	Name:PlayerPoweryuikoskill1
+		"灵能冲击波"
+	End
+	
+	Type:PlayerPoweryuikoskill1
+		"远程攻击 冷却时间：8s"
+	End
+	
+	Desc:PlayerPoweryuikoskill1
+		"在目标区域释放痛苦的灵能，撕碎区域敌人。"
+	End
+
+	Name:PlayerPoweryuikoskill2
+		"灵能奇点"
+	End
+	
+	Type:PlayerPoweryuikoskill2
+		"控制/持续伤害 冷却时间：15s"
+	End
+	
+	Desc:PlayerPoweryuikoskill2
+		"在目标区域使用灵能挤压出一个过载的奇点，将一切敌人牵引到中心并且用灵能风暴折磨他们。"
+	End
+
+
+	Name:PlayerPoweryuikoskill3
+		"纳米注入"
+	End
+	
+	Type:PlayerPoweryuikoskill3
+		"强化/护盾 冷却时间：18s"
+	End
+	
+	Desc:PlayerPoweryuikoskill3
+		"将无数纳米机器人注入身体，强化各项数值8S，并且生成一个在消失后会爆炸的护盾，存在8S。护盾爆炸时百合子会停止指令。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill4
+		"撕裂相位"
+	End
+	
+	Type:PlayerPoweryuikoskill4
+		"传送/近战 冷却时间：15s"
+	End
+	
+	Desc:PlayerPoweryuikoskill4
+		"撕开相位裂缝，传送到目标区域，撞到的敌方单位会被卷入时空乱流，受到大量伤害并且瘫痪。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill5
+		"欧米茄震荡波"
+	End
+	
+	Type:PlayerPoweryuikoskill5
+		"范围伤害 冷却时间：35s"
+	End
+	
+	Desc:PlayerPoweryuikoskill5
+		"用复仇的怒火引爆空气中充斥着的灵能，给区域内的敌人带来毁灭。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill6
+		"援军召唤"
+	End
+	
+	Type:PlayerPoweryuikoskill6
+		"召唤支援 冷却时间：45s"
+	End
+	
+	Desc:PlayerPoweryuikoskill6
+		"有时候百合子也是需要帮助的。0.o"
+	End
+
+
+SCRIPT: SKILLFROMSTRUCTURE
+"技能可以在建筑栏使用"
+END
+
+NAME:JapanEmperorMechaX
+"纳米鬼王"
+END
+
+SCRIPT: HPZZ
+"鬼面蛛血量："
+END
+
+SCRIPT: SKILL1
+"百合子获得灵能冲击波，纳米鬼王机甲激活压制镭射。"
+END
+
+SCRIPT: SKILL2
+"百合子获得灵能奇点，纳米鬼王机甲激活肩部副炮。"
+END
+
+SCRIPT: SKILL3
+"百合子获得纳米注入纳米鬼王机甲激活光子导弹阵列。"
+END
+
+SCRIPT: SKILL4
+"已获得主控室坐标。"
+END
+
+SCRIPT: LABSELFDES
+"实验室自毁启动"
+END
+
+SCRIPT: FREE_CAM
+"相机可以自由移动"
+END
+
+MISSIONOBJ:GET1
+"达到集合点"
+END
+
+MISSIONOBJ:GETSKILL
+"激活各项灵能纳米虫使用权限"
+END
+
+MISSIONOBJ:GETKEY
+"获得电梯井大门密钥"
+END
+
+MISSIONOBJ:MOVETOELE
+"前往电梯井"
+END
+
+MISSIONOBJ:PRO
+"百合子-X不能被摧毁"
+END
+
+MISSIONOBJ:PRO
+"百合子-X不能被摧毁"
+END
+
+MISSIONOBJ:HACK
+"在纳米虫终端植入病毒"
+END
+
+SUBTITLE:EVA1
+"[0.0: 5.0]盟军掌控了这间实验室并且正在尝试解析我们的纳米技术。[5.0: 10.0]为了启用纳米仿生人与机甲的备用协议，[10.0: 15.0]我们必须把这份病毒传入控制中枢。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 2.5]成功接入纳米中枢。[2.5: 5.0]正在覆写执行协议。[5.0: 7.5]开始重新初始化纳米百合子。[7.5: 11.0]一些纳米技术的使用权限被封锁了,[11: 15.0]需要通过纳米百合子的虹膜扫描才能开启。"
+END
+
+SUBTITLE:EVA3
+"[0.0: 2.5]实验室自毁进程已经启动！[2.5: 5.0]请迅速撤离这片区域！"
+END
+
+SUBTITLE:NINJIA1
+"[0.0: 5.0]忍者：嘘！小点声，我们的忍术不能太过于浮躁，否则会露馅的！"
+END
+
+SUBTITLE:NINJIA2
+"[0.0: 5.0]忍者：释放忍术！"
+END
+
+SUBTITLE:NINJIA3
+"[0.0: 5.0]忍者：病毒已经上传。"
+END
+
+SUBTITLE:YURIKO1
+"[0.0: 5.0]百合子：我。。。在哪里？我。。。是谁？"
+END
+
+SUBTITLE:YURIKO2
+"[0.0: 5.0]百合子：啊啊啊！！我感到了。。。仇恨的力量涌入了我的身体。。。。。"
+END
+
+SUBTITLE:YURIKO3
+"[0.0: 5.0]百合子：我感觉到了我的精神与某台机甲连接在了一起。。。[5.0: 10.0]还有无数折磨敌人的念头。。。。"
+END
+
+SUBTITLE:YURIKO4
+"[0.0: 5.0]百合子：这些纳米虫可以很好的保护我。"
+END
+
+SUBTITLE:YURIKO5
+"[0.0: 5.0]百合子：主控室的信息出现在了我的脑海之中。。。"
+END
+
+SUBTITLE:YURIKO6
+"[0.0: 5.0]百合子：我好像能控制入口的电梯井了。"
+END
+
+SUBTITLE:YURIKO7
+"[0.0: 5.0]百合子：这。。。这是什么东西？"
+END
+
+SUBTITLE:YURIKO8
+"[0.0: 5.0]百合子：外面的。。。是阳光，是自由吗？"
+END
+
+SUBTITLE:DAZI1
+"[0.0: 5.0]达朗：百合子，作为帝国的战略武器，[5.0: 10.0]你有义务继续为帝国而战！"
+END

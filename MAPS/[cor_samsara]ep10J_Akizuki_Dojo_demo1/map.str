@@ -1,0 +1,251 @@
+// yuriko
+	
+	Name:yuriko
+		"纳米百合子"
+	End
+	
+	Desc:yuriko
+		"百合子的复制体，由纳米技术合成，无比强大但也毫无人性只知道复仇与杀戮而及其残暴。"
+	End
+	
+	Type:yuriko
+		"英雄单位/毁灭者单位"
+	End
+	
+	Name:PlayerPoweryuikoskill1
+		"灵能冲击波"
+	End
+	
+	Type:PlayerPoweryuikoskill1
+		"远程攻击 冷却时间：8s"
+	End
+	
+	Desc:PlayerPoweryuikoskill1
+		"在目标区域释放痛苦的灵能，撕碎区域敌人。"
+	End
+
+	Name:PlayerPoweryuikoskill2
+		"灵能奇点"
+	End
+	
+	Type:PlayerPoweryuikoskill2
+		"控制/持续伤害 冷却时间：15s"
+	End
+	
+	Desc:PlayerPoweryuikoskill2
+		"在目标区域使用灵能挤压出一个过载的奇点，将一切敌人牵引到中心并且用灵能风暴折磨他们。"
+	End
+
+
+	Name:PlayerPoweryuikoskill3
+		"纳米注入"
+	End
+	
+	Type:PlayerPoweryuikoskill3
+		"强化/护盾 冷却时间：18s"
+	End
+	
+	Desc:PlayerPoweryuikoskill3
+		"将无数纳米机器人注入身体，强化各项数值8S，并且生成一个在消失后会爆炸的护盾，存在8S。护盾爆炸时百合子会停止指令。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill4
+		"撕裂相位"
+	End
+	
+	Type:PlayerPoweryuikoskill4
+		"传送/近战 冷却时间：15s"
+	End
+	
+	Desc:PlayerPoweryuikoskill4
+		"撕开相位裂缝，传送到目标区域，撞到的敌方单位会被卷入时空乱流，受到大量伤害并且瘫痪。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill5
+		"欧米茄震荡波"
+	End
+	
+	Type:PlayerPoweryuikoskill5
+		"范围伤害 冷却时间：35s"
+	End
+	
+	Desc:PlayerPoweryuikoskill5
+		"用复仇的怒火引爆空气中充斥着的灵能，给区域内的敌人带来毁灭。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill6
+		"援军召唤"
+	End
+	
+	Type:PlayerPoweryuikoskill6
+		"召唤支援 冷却时间：45s"
+	End
+	
+	Desc:PlayerPoweryuikoskill6
+		"有时候百合子也是需要帮助的。0.o"
+	End
+
+Name:JapanKenjiMechaX
+"纳米鬼王·欧米茄"
+End
+
+Desc:JapanKenjiMechaX
+"极度危险的精英机甲单位。每一台机体内部均植入百合子复制体的大脑，用以释放高度不稳定的暴虐灵能。在完成能量充能后，可爆发出毁灭性的灵能打击，足以在瞬间摧毁成建制部队。"
+End
+
+Type:JapanKenjiMechaX
+"精英纳米机甲"
+End
+
+
+
+
+MAP:MAPNAME
+"[COR]A02·帝2·秋月道馆·传承之器" 
+END
+
+NAME:JapanEmperorMechaX
+"纳米鬼王"
+END
+
+SCRIPT: run
+"未来科技公司的主力部队即将全力围剿百合子！请立刻放弃基地保护百合子快速撤离"
+END
+
+SCRIPT: escapecd
+"裂隙装置冷却时间 : "
+END
+
+SCRIPT: intovillage
+"进入村庄"
+END
+
+
+SCRIPT: beginbuild
+"与道馆部队会合"
+END
+
+
+SCRIPT: getskill1
+"获得相位跳跃"
+END
+
+SCRIPT: getskill2
+"获得欧米茄震荡波"
+END
+
+SCRIPT: getskill3
+"开始撤离"
+END
+
+SCRIPT: yurikodanger
+"百合子生命垂危，已经启用裂隙装置逃生。裂隙装置有30秒的冷却时间。"
+END
+
+SCRIPT: yurikolossdis
+""
+END
+
+MISSIONOBJ: attack2l
+"摧毁干扰装置消除被控制的纳米虫组成的屏障"
+END
+
+MISSIONOBJ: P2
+"在机甲分析数据时保护机甲AI的中枢充能器"
+END
+
+SCRIPT: P2
+"在机甲分析数据时保护机甲AI的中枢充能器"
+END
+
+MISSIONOBJ:move
+"前往秋月道馆与秘密研究新型AI机甲的部队汇合"
+END
+
+MISSIONOBJ: move2
+"鬼王X的AI完成了数据分析，对伪装成庙宇的充能器使用百合子的灵能奇点即可激活机甲拷贝结果"
+END
+
+MISSIONOBJ: protect
+" 百合子必须存活"
+END
+
+MISSIONOBJ: protect?chinese
+" 百合子必须存活"
+END
+
+MISSIONOBJ: protect2X
+" 保护正在下载传送原始数据的秋月道馆数据中枢"
+END
+
+MISSIONOBJ: move3
+" 在未来科技公司的部队淹没这里前逃离"
+END
+
+
+MISSIONOBJ: capture
+" 修复电力设备重新激活防御设施"
+END
+
+SCRIPT: fu
+" 侦测到未来科技援军"
+END
+
+SCRIPT: count
+" 数据下载时间："
+END
+
+
+SCRIPT: money0
+" 开始上传数据，百合子获得新的支援核心"
+END
+
+SCRIPT: money1
+" 一架鬼王X开始充能，已下载了时空裂隙最大扰动的地理位置数据，百合子获得新的纳米技能核心——相位跳跃"
+END
+
+SCRIPT: money2
+" 一架鬼王X开始充能，已下载了时空裂隙最大扰动的地理位置数据，百合子获得新的纳米终极技能核心——心灵冲击波"
+END
+
+SCRIPT: money3?
+" 一架鬼王X开始充能，已下载了时空裂隙最大扰动的机器精确参数"
+END
+
+SUBTITLE:EVA1
+"[0.0: 3.0]盟军目前已经空降到了道馆附近的村庄，[3.0: 5.0]但是他们还尚未发现道馆的具体位置。[5.0: 9.0]我们将从河谷北上，与道馆部队汇合。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 3.0]鬼王X的原型机完成了数据分析。[3.0: 8.0]现在可以用百合子的二技能灵能脉冲激活鬼王X"
+END
+
+SUBTITLE:EVA3
+"[0.0: 5.0]盟军干扰并且控制了我们的纳米虫并且建立了一处屏障。[5.0: 8.0]必须摧毁两处干扰器才能逃离这里。"
+END
+
+SUBTITLE:YURIKO1
+"[0.0: 4.0]百合子：这里，我的记忆中似乎有印象。。"
+END
+
+SUBTITLE:YURIKO2
+"[0.0: 4.0]百合子：看来我可以呼叫支援了。"
+END
+
+SUBTITLE:YURIKO3
+"[0.0: 4.0]百合子：相位撕裂已经就绪。"
+END
+
+SUBTITLE:YURIKO4
+"[0.0: 4.0]百合子：灵能，充斥在空气之中！。"
+END
+
+SUBTITLE:DAZI1
+"[0.0: 4.0]达朗：数据已经收集完毕，准许撤离。"
+END

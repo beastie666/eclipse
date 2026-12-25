@@ -1,0 +1,243 @@
+MAP:MAPNAME
+"[COR]A14·苏4·季风海峡·死亡运输线" 
+END
+
+NAME:PilotSnipeSpecialPowerX
+		"射击油箱"
+End
+
+DESC:PilotSnipeSpecialPowerX
+		"精准击穿对方载具的油箱，可以瞬间对中小载具造成毁灭性的伤害或瘫痪大型载具一定时间"
+End
+
+
+// Reaper
+	
+	Name:SovietHeavyWalkerVehicle
+		"收割机甲"
+	End
+	
+	Desc:SovietHeavyWalkerVehicle
+		"体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。"
+	End
+	
+	Type:SovietHeavyWalkerVehicle
+		"反装甲/反飞行器机甲"
+	End
+	
+	Name:SovietHeavyWalkerDeployedTurret
+		"Reaper Turret"
+	End
+	
+	Desc:SovietHeavyWalkerDeployedTurret
+		"Legless and entrenched, these failed prototypes still can deal death to whatever draws near."
+	End
+	
+	Type:SovietHeavyWalkerDeployedTurret
+		"Advanced Base Defense"
+	End
+	
+	Name:LeapDeploySpecialPowerX
+		"机甲重跃"
+	End
+	
+	Desc:LeapDeploySpecialPowerX
+		"收割机甲弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+	
+	DialogEvent:MSIn_Reaper1
+		"*收割机甲是体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。他们的特殊技能是将自己弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+
+
+
+
+
+
+// Desolator
+	
+Name:SovietDesolatorInfantryX
+		"辐射工兵"
+	End
+	
+	Desc:SovietDesolatorInfantryX
+		"厚重的防化服保护着这些虐杀者，使他们免于受到自己作为武器使用的恐怖毒剂伤害。"
+	End
+	
+	Type:SovietDesolatorInfantryX
+		"高级反步兵单位"
+	End
+	
+	Name:DesolatorWeaponModeX
+		"粘液球模式"
+	End
+	
+	Desc:DesolatorWeaponModeX
+		"切换至发射能腐蚀装甲的污秽粘液球。配合死亡喷雾使用效果最佳。"
+	End
+	
+	Name:DesolatorWeaponModeOffX
+		"死亡喷雾模式"
+	End
+	
+	Desc:DesolatorWeaponModeOffX
+		"切换回喷射有毒液体流，可溶解血肉与骨骼。"
+	End
+	
+	DialogEvent:MSIn_Desolator1
+		"*辐射工兵是使用储存在防化服内致命毒剂作战的重型步兵。他们既可以向步兵喷洒毒素，也可以切换至粘液球模式，向车辆发射爆炸性的腐蚀酸液球。他们的喷雾还能清除敌方驻军。"
+	End
+
+// SovietDesolatorInfantry_FIRE
+	
+Name:SovietDesolatorInfantry_FIRE
+		"苏指——猩红动力装甲"
+	End
+	
+	Desc:SovietDesolatorInfantry_FIRE
+		"厚重的装甲保护着苏指，使他可以在战场上用喷火器和电浆炮大杀四方。"
+	End
+	
+	Type:SovietDesolatorInfantry_FIRE
+		"特种兵"
+	End
+	
+	Name:DesolatorFIREWeaponMode
+		"电浆炮模式"
+	End
+	
+	Desc:DesolatorFIREWeaponMode
+		"切换至发射能焚毁装甲与飞行器的电浆球。反装甲/对空"
+	End
+	
+	Name:DesolatorFIREWeaponModeOff
+		"烈焰喷射器模式"
+	End
+	
+	Desc:DesolatorFIREWeaponModeOff
+		"切换回烈焰喷射器，可以反驻军与一切地面单位。"
+	End
+	
+	DialogEvent:MSIn_DesolatorFIRE1
+		"*没错，苏指以前就是干这个的。"
+	End
+
+//Sovietcommadopower
+
+      NAME:PlayerPowersovietskill1
+		"伞兵空降"
+	End
+
+    TYPE:PlayerPowersovietskill1
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill1
+		"对伟大苏维埃的信仰和荣耀的追求使得这写年轻的步兵不惧死亡地赶到前线。"
+	End
+
+      NAME:PlayerPowersovietskill2
+		"空投载具"
+	End
+
+   TYPE:PlayerPowersovietskill2
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill2
+		"钢铁洪流的一部分亦是钢铁洪流"
+	End
+
+      NAME:PlayerPowersovietskill3
+		"战术核弹头"
+	End
+
+   TYPE:PlayerPowersovietskill3
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowersovietskill3
+		"巨大的弹头将在产生强烈爆炸的同时污染这块土地，这里将寸草不生。"
+	End
+
+
+      NAME:PlayerPowersovietskill4
+		"喀秋莎火箭打击"
+	End
+
+   TYPE:PlayerPowersovietskill4
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowersovietskill4
+		"锁定范围内所有敌人，发射四轮集束火箭进行饱和式打击。"
+	End
+
+
+MISSIONOBJ:PROMCV
+"保护运输放射性气矿的运输船 "
+END
+
+MISSIONOBJ:CAPX
+"占领防御建筑巩固防线"
+END
+
+MISSIONOBJ:ATTACK1
+"击败盟军的部队"
+END
+
+MISSIONOBJ:ATTACKBOSS
+"击退未知的威胁"
+END
+
+MISSIONOBJ:BUILD
+"在航线附近部署防御力量"
+END
+
+SCRIPT: LASTRUSH
+"最后一波！！"
+END
+
+MISSIONOBJ:PRODF
+"以炮台为据点建造大量防空火力构建防线"
+END
+
+SCRIPT: MCVCOME
+"运输部队抵达时间（尽量在运输舰队抵达前击败盟军的部队）："
+END
+
+SCRIPT: ROCKETLAUNCH
+"娜塔莎可部署支援技能：集群火箭打击"
+END
+
+SCRIPT: MCVC
+"运输船总数：32 /已出发的运输船："
+END
+
+SCRIPT: MCVD
+"最大允许被摧毁的运输船：7 / 已被摧毁的运输船："
+END
+
+SUBTITLE:EVA1
+"[0.0: 4.0]运输气矿的舰队即将抵达。[4.0: 8.0]我们需要在这里部署防御力量，[8.0: 10.0]应对帝国部队的阻击。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 2.0]盟军似乎得到了情报，[2.0: 6.0]请快速消灭他们以便拓展矿脉。"
+END
+
+SUBTITLE:EVA3
+"[0.0: 2.0]侦测到帝国舰队。[2.0: 6.0]帝国空中火箭部队正在接近，[6.0: 10.0]请在岛屿上部署大量防空火力。"
+END
+
+SUBTITLE:EVA4
+"[0.0: 2.0]多重火箭打击就绪，[2.0: 6.0]可以指挥娜塔莎打击防范内所有敌人。"
+END
+
+SUBTITLE:EVABOSS
+"[0.0: 2.0]检测到异常能量波动，[2.0: 6.0]未知的威胁正在逼近。"
+END
+
+SUBTITLE:EVATHREAT
+"[0.0: 2.0]达朗：这些气矿就当是你葬礼的进礼吧，[2.0: 6.0]达朗：希望我的另一个”惊喜“你也会喜欢。"
+END

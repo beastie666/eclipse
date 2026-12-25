@@ -1,0 +1,131 @@
+MAP:MAPNAME
+"[COR]A10·盟5·英吉利海峡·熔岩心跳" 
+END
+
+
+NAME:PlayerPoweralliedeclipseskill1
+"超时空加速粒子"
+END
+
+TYPE:PlayerPoweralliedeclipseskill1
+"范围增益"
+END
+
+DESC:PlayerPoweralliedeclipseskill1
+"将加速粒子附着于范围内的盟军部队表面，他们的的时间流逝将会加快，增加攻速和移速和生产速度。"
+END
+
+NAME:PlayerPoweralliedeclipseskill2
+"引力奇点"
+END
+
+TYPE:PlayerPoweralliedeclipseskill2
+"范围控制"
+END
+
+DESC:PlayerPoweralliedeclipseskill2
+"创造一个引力场将敌人吸引到中心。"
+END
+
+//TANYA
+
+Name:PlayerPowerTimeNovaNova
+		"时停腰带"
+	End
+	
+	Desc:PlayerPowerTimeNovaNova
+		"引发小型时停，把周围的敌人全部变成活靶子。"
+	End
+	
+	Type:PlayerPowerTimeNovaNova
+		"时停目标"
+	End
+
+Name:CryoBomb
+		"冰冻手雷"
+	End
+	
+	Desc:CryoBomb
+		"扔出可以瞬间冻结敌人的高科技手雷。"
+	End
+	
+	Type:CryoBomb
+		"冰冻目标"
+	End
+
+Name:Cycromisslebeam
+		"急冻射线"
+	End
+	
+	Desc:Cycromisslebeam
+		"发射出能急剧降低目标范围内温度的射线，甚至可以改变海水密度使得潜艇上浮。"
+	End
+	
+	Type:Cycromisslebeam
+		"冰冻目标"
+	End
+
+
+MISSIONOBJ:PROBASE
+" 保护沿岸基地"
+END
+
+MISSIONOBJ:CAPLAB
+" 摧毁火山控制要塞"
+END
+
+MISSIONOBJ:ATTACKBASE
+" 击败苏军"
+END
+
+MISSIONOBJ:FROZENVACANO
+"冰冻火山以减缓地壳运动"
+END
+
+SCRIPT: REINFORCE1
+"授权波塞冬"
+END
+
+SCRIPT: DONEPREATTACK
+" 完成抵挡进攻"
+END
+
+SCRIPT: DESRORYONEFORTRESS1
+" 摧毁控制要塞1"
+END
+
+SCRIPT: DESRORYONEFORTRESS2
+" 摧毁控制要塞2"
+END
+
+SCRIPT: DESRORYONEFORTRESS3
+" 摧毁控制要塞3"
+END
+
+SCRIPT: DESRORYONEFORTRESS4
+" 摧毁控制要塞4"
+END
+
+SCRIPT: FIRELONGRANGELAVADELAY
+" 定向岩浆爆发倒计时："
+END
+
+SCRIPT: BLACKHOLE
+" 已经激活引力奇点，可以在战场上创造引力场。"
+END
+
+SUBTITLE:EVA_WARNING1
+"[0.0: 5.0]警告，检测到地壳运动。"
+END
+
+SUBTITLE:EVA_WARNING2
+"[0.0: 5.0]警告，检测到定向地壳运动。"
+END
+
+SUBTITLE:EVA_bosai
+"[0.0: 4.0]未来科技公司为我们的巡洋舰升级了武器，[4.0: 8.0]这些波塞冬巡洋舰绝对会帮助你夺取制海权。"
+END
+
+SUBTITLE:EVA_donelab
+"[0.0: 4.0]所有火山要塞已被摧毁，[4.0: 8.0]火山进入休眠。"
+END

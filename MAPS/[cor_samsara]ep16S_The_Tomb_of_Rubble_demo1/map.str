@@ -1,0 +1,373 @@
+MAP:MAPNAME
+"[COR]A19·苏9·塔克拉马干·砾石之棺" 
+END
+
+NAME:PilotSnipeSpecialPowerX
+		"射击油箱"
+End
+
+DESC:PilotSnipeSpecialPowerX
+		"精准击穿对方载具的油箱，可以瞬间对中小载具造成毁灭性的伤害或瘫痪大型载具一定时间"
+End
+
+
+// Reaper
+	
+	Name:SovietHeavyWalkerVehicle
+		"收割机甲"
+	End
+	
+	Desc:SovietHeavyWalkerVehicle
+		"体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。"
+	End
+	
+	Type:SovietHeavyWalkerVehicle
+		"反装甲/反飞行器机甲"
+	End
+	
+	Name:SovietHeavyWalkerDeployedTurret
+		"Reaper Turret"
+	End
+	
+	Desc:SovietHeavyWalkerDeployedTurret
+		"Legless and entrenched, these failed prototypes still can deal death to whatever draws near."
+	End
+	
+	Type:SovietHeavyWalkerDeployedTurret
+		"Advanced Base Defense"
+	End
+	
+	Name:LeapDeploySpecialPowerX
+		"机甲重跃"
+	End
+	
+	Desc:LeapDeploySpecialPowerX
+		"收割机甲弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+	
+	DialogEvent:MSIn_Reaper1
+		"*收割机甲是体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。他们的特殊技能是将自己弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+
+
+
+
+
+
+// Desolator
+	
+Name:SovietDesolatorInfantryX
+		"辐射工兵"
+	End
+	
+	Desc:SovietDesolatorInfantryX
+		"厚重的防化服保护着这些虐杀者，使他们免于受到自己作为武器使用的恐怖毒剂伤害。"
+	End
+	
+	Type:SovietDesolatorInfantryX
+		"高级反步兵单位"
+	End
+	
+	Name:DesolatorWeaponModeX
+		"粘液球模式"
+	End
+	
+	Desc:DesolatorWeaponModeX
+		"切换至发射能腐蚀装甲的污秽粘液球。配合死亡喷雾使用效果最佳。"
+	End
+	
+	Name:DesolatorWeaponModeOffX
+		"死亡喷雾模式"
+	End
+	
+	Desc:DesolatorWeaponModeOffX
+		"切换回喷射有毒液体流，可溶解血肉与骨骼。"
+	End
+	
+	DialogEvent:MSIn_Desolator1
+		"*辐射工兵是使用储存在防化服内致命毒剂作战的重型步兵。他们既可以向步兵喷洒毒素，也可以切换至粘液球模式，向车辆发射爆炸性的腐蚀酸液球。他们的喷雾还能清除敌方驻军。"
+	End
+
+// SovietDesolatorInfantry_FIRE
+	
+Name:SovietDesolatorInfantry_FIRE
+		"苏指——猩红动力装甲"
+	End
+	
+	Desc:SovietDesolatorInfantry_FIRE
+		"厚重的装甲保护着苏指，使他可以在战场上用喷火器和电浆炮大杀四方。"
+	End
+	
+	Type:SovietDesolatorInfantry_FIRE
+		"特种兵"
+	End
+	
+	Name:DesolatorFIREWeaponMode
+		"电浆炮模式"
+	End
+	
+	Desc:DesolatorFIREWeaponMode
+		"切换至发射能焚毁装甲与飞行器的电浆球。反装甲/对空"
+	End
+	
+	Name:DesolatorFIREWeaponModeOff
+		"烈焰喷射器模式"
+	End
+	
+	Desc:DesolatorFIREWeaponModeOff
+		"切换回烈焰喷射器，可以反驻军与一切地面单位。"
+	End
+	
+	DialogEvent:MSIn_DesolatorFIRE1
+		"*没错，苏指以前就是干这个的。"
+	End
+
+//Sovietcommadopower
+
+      NAME:PlayerPowersovietskill1
+		"伞兵空降"
+	End
+
+    TYPE:PlayerPowersovietskill1
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill1
+		"对伟大苏维埃的信仰和荣耀的追求使得这写年轻的步兵不惧死亡地赶到前线。"
+	End
+
+      NAME:PlayerPowersovietskill2
+		"空投载具"
+	End
+
+   TYPE:PlayerPowersovietskill2
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill2
+		"钢铁洪流的一部分亦是钢铁洪流"
+	End
+
+      NAME:PlayerPowersovietskill3
+		"战术核弹头"
+	End
+
+   TYPE:PlayerPowersovietskill3
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowersovietskill3
+		"巨大的弹头将在产生强烈爆炸的同时污染这块土地，这里将寸草不生。"
+	End
+
+
+      NAME:PlayerPowersovietskill4
+		"喀秋莎火箭打击"
+	End
+
+   TYPE:PlayerPowersovietskill4
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowersovietskill4
+		"锁定范围内所有敌人，发射四轮集束火箭进行饱和式打击。"
+	End
+
+
+NAME:PilotSnipeSpecialPowerX
+		"射击油箱"
+End
+
+DESC:PilotSnipeSpecialPowerX
+		"精准击穿对方载具的油箱，可以瞬间对中小载具造成毁灭性的伤害或瘫痪大型载具一定时间"
+End
+
+
+// Reaper
+	
+	Name:SovietHeavyWalkerVehicle
+		"收割机甲"
+	End
+	
+	Desc:SovietHeavyWalkerVehicle
+		"体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。"
+	End
+	
+	Type:SovietHeavyWalkerVehicle
+		"反装甲/反飞行器机甲"
+	End
+	
+	Name:SovietHeavyWalkerDeployedTurret
+		"Reaper Turret"
+	End
+	
+	Desc:SovietHeavyWalkerDeployedTurret
+		"Legless and entrenched, these failed prototypes still can deal death to whatever draws near."
+	End
+	
+	Type:SovietHeavyWalkerDeployedTurret
+		"Advanced Base Defense"
+	End
+	
+	Name:LeapDeploySpecialPowerX
+		"机甲重跃"
+	End
+	
+	Desc:LeapDeploySpecialPowerX
+		"收割机甲弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+	
+	DialogEvent:MSIn_Reaper1
+		"*收割机甲是体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。他们的特殊技能是将自己弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+
+
+
+
+
+
+// Desolator
+	
+Name:SovietDesolatorInfantryX
+		"辐射工兵"
+	End
+	
+	Desc:SovietDesolatorInfantryX
+		"厚重的防化服保护着这些虐杀者，使他们免于受到自己作为武器使用的恐怖毒剂伤害。"
+	End
+	
+	Type:SovietDesolatorInfantryX
+		"高级反步兵单位"
+	End
+	
+	Name:DesolatorWeaponModeX
+		"粘液球模式"
+	End
+	
+	Desc:DesolatorWeaponModeX
+		"切换至发射能腐蚀装甲的污秽粘液球。配合死亡喷雾使用效果最佳。"
+	End
+	
+	Name:DesolatorWeaponModeOffX
+		"死亡喷雾模式"
+	End
+	
+	Desc:DesolatorWeaponModeOffX
+		"切换回喷射有毒液体流，可溶解血肉与骨骼。"
+	End
+	
+	DialogEvent:MSIn_Desolator1
+		"*辐射工兵是使用储存在防化服内致命毒剂作战的重型步兵。他们既可以向步兵喷洒毒素，也可以切换至粘液球模式，向车辆发射爆炸性的腐蚀酸液球。他们的喷雾还能清除敌方驻军。"
+	End
+
+// SovietDesolatorInfantry_FIRE
+	
+Name:SovietDesolatorInfantry_FIRE
+		"苏指——猩红动力装甲"
+	End
+	
+	Desc:SovietDesolatorInfantry_FIRE
+		"厚重的装甲保护着苏指，使他可以在战场上用喷火器和电浆炮大杀四方。"
+	End
+	
+	Type:SovietDesolatorInfantry_FIRE
+		"特种兵"
+	End
+	
+	Name:DesolatorFIREWeaponMode
+		"电浆炮模式"
+	End
+	
+	Desc:DesolatorFIREWeaponMode
+		"切换至发射能焚毁装甲与飞行器的电浆球。反装甲/对空"
+	End
+	
+	Name:DesolatorFIREWeaponModeOff
+		"烈焰喷射器模式"
+	End
+	
+	Desc:DesolatorFIREWeaponModeOff
+		"切换回烈焰喷射器，可以反驻军与一切地面单位。"
+	End
+	
+	DialogEvent:MSIn_DesolatorFIRE1
+		"*没错，苏指以前就是干这个的。"
+	End
+
+MISSIONOBJ:PROHERO
+"指挥官乘坐的坦克不能被摧毁"
+END
+
+MISSIONOBJ:INTERCEPTMISSILE
+"拦截磁力星改造装置运载火箭"
+END
+
+
+MISSIONOBJ:SHOTDOUNSITELITE
+"击落毁灭磁力星"
+END
+
+MISSIONOBJ:ATTACKDRAGON
+"击落青龙歼星舰"
+END
+
+
+MISSIONOBJ:ATTACKBOSS
+"摧毁库可夫的高级实验中心"
+END
+
+Name:SUS_ELECTICALBALL
+"毁灭磁力星"
+END
+
+NAME:plantedestructioncannon
+"行星裂解炮"
+END
+
+TYPE:plantedestructioncannon
+"终极武器"
+END
+
+DESC:plantedestructioncannon
+"向地面注入巨大的能量，破坏下方的一切"
+END
+
+Name:DUMMY_DRAGONSHIP
+"青龙歼星舰"
+END
+
+SCRIPT: PRERUSH1
+"攻击结束："
+END
+
+SCRIPT: MAGNATIC_SATELITE_COUNT
+"磁力星改造装置运载火箭数量："
+END
+
+SUBTITLE:EVA1
+"[0.0: 4.0]指挥官，雷达检测到神州的空降部队正在接近。[4.0: 8.0]我们必须立刻建立防线。[8.0: 12.0]敌军数量远超预期，[12.0:16.0]这些天启坦克将协助你抵御进攻。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 4.0]库可夫切断了我们与后方的通讯。[4.0: 8.0]娜塔莎无法呼叫援军。"
+END
+
+SUBTITLE:EVASATE
+"[0.0: 4.0]检测到库可夫发射多枚运载火箭，我们可以在其进入轨道前进行拦截。"
+END
+
+SUBTITLE:EVA3
+"[0.0: 4.0]检测到神州的巨型战舰，其搭载大量高威胁武器。[4.0: 8.0]绝不能让它接近我们的基地。"
+END
+
+SUBTITLE:kukof1
+"[0.0: 4.0]库可夫：指挥官，我确实要感谢你击退了神州的进攻。[4.0: 8.0]但遗憾的是，在先知的预言中，并没有你的未来。[8.0: 12.0]我欣赏你的忠诚，不过这里——[12.0:16.0]将成为你的葬身之地。"
+END
+
+SUBTITLE:kukof2
+"[0.0: 4.0]库可夫：你很幸运，将成为我新武器的首个实验对象。[4.0: 8.0]试想，一个搭载反应炉的空间站，会释放出何等能量？[8.0: 12.0]当电流将你化为灰烬时，我会亲自见证这一刻。"
+END
+
+SUBTITLE:kukof3
+"[0.0: 4.0]库可夫：命运不会永远眷顾你，指挥官。[4.0: 8.0]下一次见面，我将亲手宣告你的死亡。[8.0: 12.0]后会有期。"
+END

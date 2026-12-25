@@ -1,0 +1,160 @@
+MAP:MAPNAME
+"[COR]A20·神1·北部雪山·坠舰点" 
+END
+
+SCRIPT: SKILLFROMSTRUCTURE
+"技能可以在建筑栏使用"
+END
+
+//Celcommadopower
+
+      NAME:PlayerPowercelcomandoskill1
+		" 雷法"
+	End
+
+    TYPE:PlayerPowercelcomandoskill1
+    "磁暴/控制 "
+	End
+
+DESC:PlayerPowercelcomandoskill1
+		"对目标区域载具与步兵造成磁暴伤害和EMP"
+	End
+
+      NAME:PlayerPowercelcomandoskill2
+		"业火"
+	End
+
+   TYPE:PlayerPowercelcomandoskill2
+    "火焰/清理驻军 "
+	End
+
+DESC:PlayerPowercelcomandoskill2
+		"在目标地区升起一阵猩红的烈火"
+	End
+
+      NAME:PlayerPowercelcomandoskill3
+		"青囊"
+	End
+
+   TYPE:PlayerPowercelcomandoskill3
+    "回复/范围BUFF "
+	End
+
+DESC:PlayerPowercelcomandoskill3
+		"生成治疗与增益光圈，回复周围友军生命并且增加周围友军与自己的移速和攻击力"
+	End
+
+
+      NAME:PlayerPowercelcomandoskill4
+		"陨星"
+	End
+
+   TYPE:PlayerPowercelcomandoskill4
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowercelcomandoskill4
+		"在目标区域随机落下几颗陨落的质子星"
+	End
+
+
+
+MISSIONOBJ:PROLIFHTCAR
+		"保护运输电池的叉车"
+End
+
+MISSIONOBJ:PROHERO
+		"神指不能战死"
+End
+
+MISSIONOBJ:MOVE1
+		"搜索目标区域"
+End
+
+MISSIONOBJ:CAP1
+		"占领废弃基地"
+End
+
+MISSIONOBJ:CAP2
+		"占领废弃雷达站"
+End
+
+MISSIONOBJ:PRO_MCV
+		"保护龙船"
+End
+
+MISSIONOBJ:ATTACK_BUILDING
+		"摧毁储存电池的仓库"
+End
+
+MISSIONOBJ:ATTACK_SNIPER
+		"击杀苏军的狙击手"
+End
+
+SCRIPT: HP_CMCV
+		"龙船血量："
+End
+
+SCRIPT: LIFT_OBJ_COUNT
+		"已收集电池数量："
+End
+
+SCRIPT: EXPLOREHOTEL
+		"探索温泉乡"
+End
+
+SCRIPT: REPAIR_DRANGONSHIP
+		"龙船修复时间："
+End
+
+SCRIPT: RERUNSYSTEM
+		"龙船引擎重启时间："
+END
+
+SCRIPT: DONECOLLECTBATTERY
+		"完成收集电池"
+END
+
+SUBTITLE:EVAC1
+"[0.0: 4.0]神指：父亲之旗舰，便坠于前方雪山深处。[4.0: 8.0]神指：苏军搜捕已至，[8.0: 12.0]神指：吾等须速行，务必先至…惟愿父亲无恙。"
+END
+
+SUBTITLE:EVAC2
+"[0.0: 3.5]神指：此间众人，皆乃父亲旧部。[3.5: 7.0]神指：旗舰坠后，遭苏军追杀，遂藏身于此。[7.0: 11.0]神指：彼等，将电磁炮与首张权限卡付与吾手。"
+END
+
+SUBTITLE:EVAC3
+"[0.0: 3.0]神指：此等残部，应知旗舰确切坠处。[3.0: 6.5]神指：彼等复将第二权限卡交予我。[6.5: 10.0]神指：事不宜迟，吾当即刻前往。"
+END
+
+SUBTITLE:EVAC4
+"[0.0: 3.0]神指：呜呼！此舰损毁竟至于斯……[3.0: 6.5]神指：父亲恐已……[6.5: 10.0]神指：须即刻于近处搜寻！"
+END
+
+SUBTITLE:EVAC5
+"[0.0: 2.5]神指：父亲……终见矣。[2.5: 5.0]神指：（对旧部）尔等尚在，甚好。[5.0: 9.0]旧部：将军遗命，以其旗舰与麾下将士，托付于您，续战。[9.0: 11.0]神指：……吾知之矣。[11.0: 14.0]神指：传令，即刻前往，夺占图中废弃前哨。[14.0: 16.0]神指：需据此点，修旗舰，整军鼓。[16.0: 18.0]神指：而后，令敌血债血偿。"
+END
+
+SUBTITLE:EVAC6
+"[0.0: 3.0]神指：图示北脊有一旧雷达站。[3.0: 6.0]神指：此类旧站，或仍连轨道支应系统。[6.0: 9.0]神指：若占而启之，可得精准空投补给。[9.0: 12.0]神指：站内应封存部分军资，值得一搏。[12.0: 14.0]神指：速遣一小队。[14.0: 16.0]神指：夺站，建讯，凡可用者，尽取之。"
+END
+
+SUBTITLE:EVAC7
+"[0.0: 3.0]神指：旗舰引擎可复，然重启需巨能。[3.0: 6.0]神指：运载之高能电池组，坠时散落，部分为苏军所获，储于其前线仓廪。[6.0: 9.0]神指：必以那工程叉车，尽夺而运回。"
+END
+
+SUBTITLE:EVAC8
+"[0.0: 3.0]神指：旗舰渐复，然行迹亦彻底曝露。[3.0: 6.0]神指：苏军前线指挥部已惊，正调兵遣将。[6.0: 9.0]神指：此后，唯坚守而已！"
+END
+
+SUBTITLE:EVAC9
+"[0.0: 4.0]神指：旗舰终复。今唯闻引擎深处低鸣，正重聚伟力。[4.0: 8.0]神指：此需时。于此最危之际，吾当如钉，将阵地死死钉于此。[8.0: 12.0]神指：雷达屏缘，现熟悉信标。乃我舰队，正破云层，全速驰来。[12.0: 16.0]神指：坚守。待首缕炮火与晨光同降，此苍茫雪原，便该由吾等书写终章。"
+END
+
+SUBTITLE:EVAC10
+"[0.0: 3.5]神指：引擎长啸，盖过风雪。父亲，您的旗舰，再翔于天。[3.5: 7.0]神指：主屏已锁敌，能量读数骤升。那令敌胆寒之主炮，充能毕。[7.0: 10.5]神指：天幕撕裂。乃我舰队，如约而至，现于当现之坐标。[10.5: 14.0]神指：然则，清算之时至矣。以血偿血，以牙还牙。"
+END
+
+SUBTITLE:EVACSNIPER
+"[0.0: 4.0]神指：敌狙已现，幸非传闻中之娜塔莎。[4.0: 8.0]神指：可以哨机麻醉针眩晕后，再行击杀。"
+END

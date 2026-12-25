@@ -1,0 +1,136 @@
+MAP:MAPNAME
+"[COR]A22·神2·西伯利亚雪原·破晓" 
+END
+
+//Celcommadopower
+
+      NAME:PlayerPowercelcomandoskill1
+		" 雷法"
+	End
+
+    TYPE:PlayerPowercelcomandoskill1
+    "磁暴/控制 "
+	End
+
+DESC:PlayerPowercelcomandoskill1
+		"对目标区域载具与步兵造成磁暴伤害和EMP"
+	End
+
+      NAME:PlayerPowercelcomandoskill2
+		"业火"
+	End
+
+   TYPE:PlayerPowercelcomandoskill2
+    "火焰/清理驻军 "
+	End
+
+DESC:PlayerPowercelcomandoskill2
+		"在目标地区升起一阵猩红的烈火"
+	End
+
+      NAME:PlayerPowercelcomandoskill3
+		"青囊"
+	End
+
+   TYPE:PlayerPowercelcomandoskill3
+    "回复/范围BUFF "
+	End
+
+DESC:PlayerPowercelcomandoskill3
+		"生成治疗与增益光圈，回复周围友军生命并且增加周围友军与自己的移速和攻击力"
+	End
+
+
+      NAME:PlayerPowercelcomandoskill4
+		"陨星"
+	End
+
+   TYPE:PlayerPowercelcomandoskill4
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowercelcomandoskill4
+		"在目标区域随机落下几颗陨落的质子星"
+	End
+
+
+
+MISSIONOBJ:INFICONS
+		"渗透进入指挥中心瘫痪雷达与通讯"
+End
+
+MISSIONOBJ:INFIPLANT
+		"瘫痪区域供电"
+End
+
+MISSIONOBJ:INFIVACUM2
+		"渗透发射井"
+End
+
+MISSIONOBJ:ATTACKAOP
+		"摧毁改进的天启坦克"
+End
+
+MISSIONOBJ:ATTACKAIR
+		"摧毁停机坪终止苏联空投"
+End
+
+MISSIONOBJ:INFIVACUM1
+		"渗透发射井"
+End
+
+SCRIPT:INFIVACUMREMAIN
+		"渗透余下的发射井"
+End
+
+MISSIONOBJ:PROBASEEHERO
+		"神指不能战死"
+End
+
+MISSIONOBJ:PROMCV
+		"龙船不能被摧毁"
+End
+
+SCRIPT: DELAYCDENDRUSH
+		"通讯恢复倒计时："
+End
+
+SCRIPT: LIFT_OBJ_COUNT
+		"已收集电池数量："
+End
+
+SCRIPT: REPAIR_DRANGONSHIP
+		"龙船修复时间："
+End
+
+SCRIPT: RERUNSYSTEM
+		"龙船引擎重启时间："
+END
+
+SCRIPT: FLYDRAGON
+		"完成基本基地建设后你可以将龙船起飞去进行进攻和拓展。"
+END
+
+SCRIPT: COUNTORBIT
+		"五雷天罚使用次数："
+END
+
+SCRIPT: COUNTORBITLIMIT
+		"五雷天罚使用上限："
+END
+
+SUBTITLE:EVAINF1
+"[0.0: 4.0]岚影刺：我可以在此发布假的广播，让守军调离。"
+END
+
+SUBTITLE:EVAruntime
+"[0.0: 4.0]副官：抓紧时间，苏军已经发现了异常，在抢修通讯了！[4.0: 8.0]如果通讯恢复了，他们就会立刻对我们的基地发射核弹！[8.0: 12.0]情况紧急，以暂时授权五雷天罚，快速搞定任务目标！"
+END
+
+SUBTITLE:EVAthreate
+"[0.0: 4.0]库可夫：你好大的胆子！竟敢来我的发射基地捣乱！[4.0: 8.0]很不巧，我的发射密码有两组，而只有一组被输入的话。。。。所有核弹都会被冻结。[8.0: 12.0]看来，你只有来手动解除了，不是吗？你觉得你还可能活下来吗？"
+END
+
+SUBTITLE:EVAangry
+"[0.0: 4.0]库可夫：你这疯子！我绝对不会让苏维埃的武器落到你手里，启动自毁程序！[4.0: 8.0]让我们走着瞧，你们这群原始社会的野蛮人！"
+END
