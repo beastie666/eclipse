@@ -1,0 +1,226 @@
+MAP:MAPNAME
+"[COR]A04·帝4·防城港·旧物的余辉" 
+END
+
+Name:JapanKenjiMechaX
+"纳米鬼王·欧米茄"
+End
+
+Desc:JapanKenjiMechaX
+"极度危险的精英机甲单位。每一台机体内部均植入百合子复制体的大脑，用以释放高度不稳定的暴虐灵能。在完成能量充能后，可爆发出毁灭性的灵能打击，足以在瞬间摧毁成建制部队。"
+End
+
+Type:JapanKenjiMechaX
+"精英纳米机甲"
+End
+
+MISSIONOBJ:A1COR
+" 占领远距离雷达 "
+END
+
+MISSIONOBJ:A2COR
+" 摧毁两岸的盟军军事力量"
+END
+
+MISSIONOBJ:GETCOR
+"占领此地的超时空枢纽 "
+END
+
+MISSIONOBJ:PCOR
+" 要塞核心建筑不能被摧毁 "
+END
+
+
+// JapanAntiVehicleShipOLD
+
+	Name:JapanAntiVehicleShipOLD
+		"原型雉刀巡洋舰"
+	End
+	
+	Desc:JapanAntiVehicleShipOLD
+		"老旧，但搭载了额外的防空火力，意外的可靠。"
+	End
+// JapanAntiVehicleShipOLD
+
+	Name:JapanAntiVehicleShipOLD
+		"原型雉刀巡洋舰"
+	End
+	
+	Desc:JapanAntiVehicleShipOLD
+		"老旧，但搭载了额外的防空火力，意外的可靠。"
+	End
+		
+
+// JapanAntiStructureShipOLD
+
+	Name:JapanAntiStructureShipOLD
+		"原型将军战舰"
+	End
+	
+	Desc:JapanAntiStructureShipOLD
+		"老旧，但升级了火力，意外的可靠。"
+	End
+	
+
+// ninjianano
+
+	Name:JapanInfiltrationInfantry_nano
+		"纳米忍者"
+	End
+	
+	Desc:JapanInfiltrationInfantry_nano
+		"在传统的基础上加上了些许科技，这些古老的武士会使用纳米隐身衣在不攻击时隐藏自己，并且可以使用纳米太刀重创地方载具。"
+	End
+	
+	Type:JapanInfiltrationInfantry_nano
+		"隐形单位/近战单位"
+	End
+
+NAME:SmokeBombSpecialPower_nano
+		"瞬身术"
+	End
+
+DESC:SmokeBombSpecialPower_nano
+		"发动忍术闪现到目标，并且扔出烟雾弹扰乱敌人视野。"
+	End
+// yuriko
+	
+	Name:yuriko
+		"纳米百合子"
+	End
+	
+	Desc:yuriko
+		"百合子的复制体，由纳米技术合成，无比强大但也毫无人性只知道复仇与杀戮而及其残暴。"
+	End
+	
+	Type:yuriko
+		"英雄单位/毁灭者单位"
+	End
+	
+	Name:PlayerPoweryuikoskill1
+		"灵能冲击波"
+	End
+	
+	Type:PlayerPoweryuikoskill1
+		"远程攻击 冷却时间：8s"
+	End
+	
+	Desc:PlayerPoweryuikoskill1
+		"在目标区域释放痛苦的灵能，撕碎区域敌人。"
+	End
+
+	Name:PlayerPoweryuikoskill2
+		"灵能奇点"
+	End
+	
+	Type:PlayerPoweryuikoskill2
+		"控制/持续伤害 冷却时间：15s"
+	End
+	
+	Desc:PlayerPoweryuikoskill2
+		"在目标区域使用灵能挤压出一个过载的奇点，将一切敌人牵引到中心并且用灵能风暴折磨他们。"
+	End
+
+
+	Name:PlayerPoweryuikoskill3
+		"纳米注入"
+	End
+	
+	Type:PlayerPoweryuikoskill3
+		"强化/护盾 冷却时间：18s"
+	End
+	
+	Desc:PlayerPoweryuikoskill3
+		"将无数纳米机器人注入身体，强化各项数值8S，并且生成一个在消失后会爆炸的护盾，存在8S。护盾爆炸时百合子会停止指令。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill4
+		"撕裂相位"
+	End
+	
+	Type:PlayerPoweryuikoskill4
+		"传送/近战 冷却时间：15s"
+	End
+	
+	Desc:PlayerPoweryuikoskill4
+		"撕开相位裂缝，传送到目标区域，撞到的敌方单位会被卷入时空乱流，受到大量伤害并且瘫痪。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill5
+		"欧米茄震荡波"
+	End
+	
+	Type:PlayerPoweryuikoskill5
+		"范围伤害 冷却时间：35s"
+	End
+	
+	Desc:PlayerPoweryuikoskill5
+		"用复仇的怒火引爆空气中充斥着的灵能，给区域内的敌人带来毁灭。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill6
+		"援军召唤"
+	End
+	
+	Type:PlayerPoweryuikoskill6
+		"召唤支援 冷却时间：45s"
+	End
+	
+	Desc:PlayerPoweryuikoskill6
+		"有时候百合子也是需要帮助的。0.o"
+	End
+
+
+SCRIPT: REINFORCEMENT
+"援军抵达时间："
+END
+
+SCRIPT: RADARCONTROL
+"控制远距离雷达"
+END
+
+SCRIPT: REINFORCEMENTARRIVE
+"百合子/将军刽子手抵达"
+END
+
+SCRIPT: RAWFLEET
+"仍然忠于帝国的旧式舰队前来支援！要塞的特殊船坞可以建造他们！"
+END
+
+SUBTITLE:EVA0
+"[0.0: 4.0]我们需要确定超时空枢纽的地点，[4.0: 8.0]在敌军后方发现一座遗弃的远距离雷达，[8.0: 12.0]占领他或许可以找到目标所在。"
+END
+
+SUBTITLE:EVA01
+"[0.0: 4.0]已经确定超时空枢纽的地点，[4.0: 8.0]浮岛要塞即将抵达。"
+END
+
+SUBTITLE:EVA1
+"[0.0: 4.0]指挥官，要塞的建造核心功能正在重启中，[4.0: 8.0]这需要一些时间，否则我们将无法唤醒[8.0: 12.0]纳米百合子以及一些往日的大杀器。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 4.0]指挥官，要塞的建造核心功能已经恢复正常。[4.0: 8.0]纳米百合子与将军刽子手已经完成充能。"
+END
+
+SUBTITLE:YURIKOEVA1
+"[0.0: 4.0]百合子：看起来，你遇到了点麻烦。[4.0: 8.0]百合子：是不是已经想我了呢？[8.0: 12.0]百合子：看看这个大家伙，我想你应该还是更喜欢我的力量。。。。对吧？"
+END
+
+SUBTITLE:EVA3
+"[0.0: 4.0]指挥官，检测到友军舰队信号。[4.0: 8.0]东京的数家幕府的旧部舰队前来支援，请不要放弃希望！"
+END
+
+SUBTITLE:FLEETEVA1
+"[0.0: 4.0]幕府旧部：为了天命，万死不辞！[4.0: 8.0]幕府旧部：指挥官，我等将效命于您！"
+END
+
+SUBTITLE:EVA4
+"[0.0: 4.0]已获得超时空锚点控制权，正在尝试建立连接。。。。[4.0: 8.0]成功进入盟军超时空传输网络，可以进行下一步行动。"
+END

@@ -1,0 +1,133 @@
+MAP:MAPNAME
+"[COR]A09·盟4·海德堡·恶魔猎手" 
+END
+
+
+
+NAME:PlayerPoweralliedeclipseskill1
+"超时空加速粒子"
+END
+
+TYPE:PlayerPoweralliedeclipseskill1
+"范围增益"
+END
+
+DESC:PlayerPoweralliedeclipseskill1
+"将加速粒子附着于范围内的盟军部队表面，他们的的时间流逝将会加快，增加攻速和移速和生产速度。"
+END
+
+NAME:PlayerPoweralliedeclipseskill2
+"引力奇点"
+END
+
+TYPE:PlayerPoweralliedeclipseskill2
+"范围控制"
+END
+
+DESC:PlayerPoweralliedeclipseskill2
+"创造一个引力场将敌人吸引到中心。"
+END
+
+//TANYA
+
+Name:PlayerPowerTimeNovaNova
+		"时停腰带"
+	End
+	
+	Desc:PlayerPowerTimeNovaNova
+		"引发小型时停，把周围的敌人全部变成活靶子。"
+	End
+	
+	Type:PlayerPowerTimeNovaNova
+		"时停目标"
+	End
+
+Name:CryoBomb
+		"冰冻手雷"
+	End
+	
+	Desc:CryoBomb
+		"扔出可以瞬间冻结敌人的高科技手雷。"
+	End
+	
+	Type:CryoBomb
+		"冰冻目标"
+	End
+
+Name:Cycromisslebeam
+		"急冻射线"
+	End
+	
+	Desc:Cycromisslebeam
+		"发射出能急剧降低目标范围内温度的射线，甚至可以改变海水密度使得潜艇上浮。"
+	End
+	
+	Type:Cycromisslebeam
+		"冰冻目标"
+	End
+
+
+
+MISSIONOBJ:IRONA
+"摧毁为天启坦克充能铁幕的飞行器"
+END
+
+MISSIONOBJ:ATTACKTESLA
+"摧毁磁暴线圈"
+END
+
+MISSIONOBJ:ATTACKPOWER1
+"摧毁前哨基地的供电设施"
+END
+
+MISSIONOBJ:ATTACKPOWER2
+"摧毁铁幕充能站的供电设施"
+END
+
+MISSIONOBJ:ATTACKIRON
+"摧毁最后一座铁幕 "
+END
+
+MISSIONOBJ:ATTACKBOSS
+"击败天启四骑士"
+END
+
+MISSIONOBJ:ATTACKBASE1
+"摧毁前哨基地 "
+END
+
+SCRIPT:DESTORYCOIL
+"摧毁线圈"
+END
+
+SCRIPT:DESTORYPP
+"摧毁电站"
+END
+
+SCRIPT:BEGINBUILD
+"正面突袭"
+END
+
+SCRIPT:DESTORTYONEPLANTE
+" 摧毁一座铁幕"
+END
+
+SCRIPT:DESTORTYBOSS
+" 击败天启四骑士"
+END
+
+SCRIPT:SKILL1
+"我们的技术部门开发出了最新的战场支援系统，现在你可以使用快捷键来使用这些支援技能。 "
+END
+
+SUBTITLE:EVA1
+"[0.0: 4.0]库可夫将军用数座铁幕把自己保护了起来。[4.0: 7.0]我们必须将这些铁幕全部摧毁才能抓住他。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 4.0]库可夫将军启动了他的私人卫队——天启四骑士。[4.0: 8.0]必须击败他们才能完全瓦解最后一道铁幕。"
+END
+
+SCRIPT: RAMIRON
+"铁幕天启来袭： "
+END

@@ -1,0 +1,231 @@
+Name:JapanKenjiMechaX
+"纳米鬼王·欧米茄"
+End
+
+Desc:JapanKenjiMechaX
+"极度危险的精英机甲单位。每一台机体内部均植入百合子复制体的大脑，用以释放高度不稳定的暴虐灵能。在完成能量充能后，可爆发出毁灭性的灵能打击，足以在瞬间摧毁成建制部队。"
+End
+
+Type:JapanKenjiMechaX
+"精英纳米机甲"
+End
+
+// ninjianano
+
+	Name:JapanInfiltrationInfantry_nano
+		"纳米忍者"
+	End
+	
+	Desc:JapanInfiltrationInfantry_nano
+		"在传统的基础上加上了些许科技，这些古老的武士会使用纳米隐身衣在不攻击时隐藏自己，并且可以使用纳米太刀重创地方载具。"
+	End
+	
+	Type:JapanInfiltrationInfantry_nano
+		"隐形单位/近战单位"
+	End
+
+NAME:SmokeBombSpecialPower_nano
+		"瞬身术"
+	End
+
+DESC:SmokeBombSpecialPower_nano
+		"发动忍术闪现到目标，并且扔出烟雾弹扰乱敌人视野。"
+	End
+
+
+// yuriko
+	
+	Name:yuriko
+		"纳米百合子"
+	End
+	
+	Desc:yuriko
+		"百合子的复制体，由纳米技术合成，无比强大但也毫无人性只知道复仇与杀戮而及其残暴。"
+	End
+	
+	Type:yuriko
+		"英雄单位/毁灭者单位"
+	End
+	
+	Name:PlayerPoweryuikoskill1
+		"灵能冲击波"
+	End
+	
+	Type:PlayerPoweryuikoskill1
+		"远程攻击 冷却时间：8s"
+	End
+	
+	Desc:PlayerPoweryuikoskill1
+		"在目标区域释放痛苦的灵能，撕碎区域敌人。"
+	End
+
+	Name:PlayerPoweryuikoskill2
+		"灵能奇点"
+	End
+	
+	Type:PlayerPoweryuikoskill2
+		"控制/持续伤害 冷却时间：15s"
+	End
+	
+	Desc:PlayerPoweryuikoskill2
+		"在目标区域使用灵能挤压出一个过载的奇点，将一切敌人牵引到中心并且用灵能风暴折磨他们。"
+	End
+
+
+	Name:PlayerPoweryuikoskill3
+		"纳米注入"
+	End
+	
+	Type:PlayerPoweryuikoskill3
+		"强化/护盾 冷却时间：18s"
+	End
+	
+	Desc:PlayerPoweryuikoskill3
+		"将无数纳米机器人注入身体，强化各项数值8S，并且生成一个在消失后会爆炸的护盾，存在8S。护盾爆炸时百合子会停止指令。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill4
+		"撕裂相位"
+	End
+	
+	Type:PlayerPoweryuikoskill4
+		"传送/近战 冷却时间：15s"
+	End
+	
+	Desc:PlayerPoweryuikoskill4
+		"撕开相位裂缝，传送到目标区域，撞到的敌方单位会被卷入时空乱流，受到大量伤害并且瘫痪。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill5
+		"欧米茄震荡波"
+	End
+	
+	Type:PlayerPoweryuikoskill5
+		"范围伤害 冷却时间：35s"
+	End
+	
+	Desc:PlayerPoweryuikoskill5
+		"用复仇的怒火引爆空气中充斥着的灵能，给区域内的敌人带来毁灭。"
+	End
+
+
+
+	Name:PlayerPoweryuikoskill6
+		"援军召唤"
+	End
+	
+	Type:PlayerPoweryuikoskill6
+		"召唤支援 冷却时间：45s"
+	End
+	
+	Desc:PlayerPoweryuikoskill6
+		"有时候百合子也是需要帮助的。0.o"
+	End
+
+
+
+
+
+
+
+MAP:MAPNAME
+"[COR]A05·帝5·科罗拉多·愚时之人" 
+END
+
+NAME:JapanEmperorMechaX
+"纳米鬼王"
+END
+
+SCRIPT:SKILL1UP
+"获得技能1强化核心 -- LV2 纳米谐振 ：延迟将释放一次瘫痪载具的余波脉冲。"
+END
+
+SCRIPT:SKILL3UP
+"获得技能2强化核心 -- LV2 灵能电涌 ： 伤害大幅度增加，范围内的飞行器也会被瘫痪并且造成伤害。西格玛充能减缓。"
+END
+
+SCRIPT:SKILL2UP
+"获得技能3强化核心 --  LV2 纳米重铸 ： 使用相位跳跃后纳米机器人会快速修复百合子受到的伤害。 西格玛充能减缓。"
+END
+
+SCRIPT:SKILL4UP
+"获得技能4强化核心 -- LV2 蓄能核心 : 使用纳米突破后将会刷新相位跳跃。西格玛充能减缓。"
+END
+
+SCRIPT:SKILL6UP
+"获得技能6强化核心 -- LV2 鬼王支援：额外召唤唯一的一架过载鬼王X机甲，强化了输出但机体及其不稳定。 "
+END
+
+SCRIPT: SIGMACD
+"西格玛协调器启动倒计时 : "
+END
+
+MISSIONOBJ:ATTACKBONUS
+"摧毁地下制造工厂 "
+END
+
+SCRIPT: SIGMAACT
+"侦测到静滞立场！侦测到超时空传送反应！"
+END
+
+SCRIPT: escapecd
+"百合子纳米重铸 ： "
+END
+
+SCRIPT: escape
+"百合子的数据已经上传云端，肉体毁坏后需花费4000资金在方舟进行纳米重铸。"
+END
+
+SCRIPT: yurikodanger
+"百合子生命垂危，已经启用裂隙装置逃生。裂隙装置有30秒的冷却时间。"
+END
+
+MISSIONOBJ:ATTACK1
+"摧毁科罗拉多大峡谷入口处的屏障"
+END
+
+MISSIONOBJ:ATTACK2
+"摧毁前哨为西格玛协调器充能的站点"
+END
+
+MISSIONOBJ:ATTACK3
+"摧毁剩余的充能站"
+END
+
+MISSIONOBJ:P1
+"运送时间机器以及达朗陛下和帝国军官的方舟必须存活"
+END
+
+MISSIONOBJ:P2
+"百合子的数据已经上传云端，肉体毁坏后需要在方舟进行纳米重铸。"
+END
+
+MISSIONOBJ:P4
+"方舟已被相位锁定，无法为百合子进行纳米重铸"
+END
+
+MISSIONOBJ:GET1
+"肃清该区域的所有敌人，在确认安全后达朗会驾驶方舟前来启动时间机器"
+END
+
+MISSIONOBJ:ATTACKBOSS
+"方舟已被未来坦克X-3相位锁定，摧毁尽快摧毁它。"
+END
+
+SUBTITLE:EVA1
+"[0.0: 4.0]盟军几乎切断了我们所有能源供给，[4.0: 6.0]为了给时间机器完全充能，[6.0: 12.0]我们必须冒险闯入未来科技公司的峡谷园区，[12.0:15.0]在这里我们检测到了大规模的能量反应。[15.0:19.0]这里一定有大规模的充能站点。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 3.0]警告！检测到时空扰动！"
+END
+
+SUBTITLE:EVA3
+"[0.0: 2.0]时间机器已经完全启动。[2.0: 5.0]指挥官我们未来再见。"
+END
+
+

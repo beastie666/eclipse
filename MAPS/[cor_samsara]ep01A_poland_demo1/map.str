@@ -1,0 +1,113 @@
+MAP:MAPNAME
+"[COR]A06·盟1·波兰边境·冰与火之歌" 
+END
+
+SCRIPT: SKILLFROMSTRUCTURE
+"技能可以在建筑栏使用"
+END
+
+//TANYA
+
+Name:PlayerPowerTimeNovaNova
+		"时停腰带"
+	End
+	
+	Desc:PlayerPowerTimeNovaNova
+		"引发小型时停，把周围的敌人全部变成活靶子。"
+	End
+	
+	Type:PlayerPowerTimeNovaNova
+		"时停目标"
+	End
+
+Name:CryoBomb
+		"冰冻手雷"
+	End
+	
+	Desc:CryoBomb
+		"扔出可以瞬间冻结敌人的高科技手雷。"
+	End
+	
+	Type:CryoBomb
+		"冰冻目标"
+	End
+
+Name:Cycromisslebeam
+		"急冻射线"
+	End
+	
+	Desc:Cycromisslebeam
+		"发射出能急剧降低目标范围内温度的射线，甚至可以改变海水密度使得潜艇上浮。"
+	End
+	
+	Type:Cycromisslebeam
+		"冰冻目标"
+	End
+
+MISSIONOBJ:MOVE1X
+"与驻扎边境的部队汇合"
+END
+
+MISSIONOBJ:MOVE2X
+"前往停机坪并且清扫苏军的防空火力"
+END
+
+MISSIONOBJ:PROX
+"在世纪轰炸机重新填充燃料前保护未来科技公司的科学家"
+END
+
+MISSIONOBJ:ATTACK1X
+"摧毁苏军的重型坦克"
+END
+
+MISSIONOBJ:ATTACK2X
+"摧毁发电站使电圈断电 "
+END
+
+MISSIONOBJ:RESX
+"解救被苏军击落的飞行器里的战俘"
+END
+
+SCRIPT: ENDRUSH
+"世纪轰炸机重新填充燃料 "
+END
+
+SCRIPT: TANYARES
+"谭雅重返战场 "
+END
+
+SUBTITLE:TANYARES
+"[0.0: 6.0]谭雅：指挥官，我受伤了，需要回基地治疗！"
+END
+
+SUBTITLE:EVA1
+"[0.0: 6.0]未来科技公司的两位重要科研人员被苏军困在了波兰边境的村庄里。[6.0: 12.0]在大部队撤退之前，你将被派遣带领一只精英小队前去营救他们。[12.0: 16.0]一旦你确定了科研人员的坐标，我们会立刻派遣增援部队。"
+END
+
+SUBTITLE:EVA15
+"[0.0: 4.0]我们为谭雅配备了未来科技提供的激光手枪和冰冻手雷。[0.0: 4.0]希望她强大的火力能给你提供帮助。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 5.0]雷达显示苏军在这里建立了重型防空单位，[5.0: 10.0]必须将他们摧毁接应的直升机才能安全抵达。"
+END
+
+SUBTITLE:EVA3
+"[0.0: 2.5.0]侦测到苏军的一股先遣部队已经接近，[2.5: 5.0]请在运输机重新装填燃料的时间内守住该区域。"
+END
+
+HOTSPOT:BBA1_OFF
+"关闭步兵自动跟随"
+END
+
+HOTSPOT:BBA2_OFF
+"关闭步兵自动跟随"
+END
+
+HOTSPOT:BBA1_ON
+"开启步兵自动跟随"
+END
+
+HOTSPOT:BBA2_ON
+"开启步兵自动跟随"
+END

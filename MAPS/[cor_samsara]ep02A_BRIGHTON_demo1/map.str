@@ -1,0 +1,84 @@
+MAP:MAPNAME
+"[COR]A07·盟2·布莱顿·红色威胁再来袭" 
+END
+
+MISSIONOBJ:FREEMCV?chinese
+" 消灭敌军解救我方被困的部队，清理出一条防御阵线 "
+END
+
+MISSIONOBJ:PROTECTMAINBASE?chinese
+" 防线不能失守 "
+END
+
+SCRIPT: LOSSRESTART?chinese
+" 你失去了所有部队！已派遣更多援军。 "
+END
+
+MISSIONOBJ:FREEMCV
+" 消灭敌军解救我方被困的部队，清理出一条防御阵线 "
+END
+
+MISSIONOBJ:PROTECTMAINBASE
+" 防线不能失守 "
+END
+
+SCRIPT: LOSSRESTART
+" 你失去了所有部队！已派遣更多援军。 "
+END
+
+MISSIONOBJ: CAPANDBUILD
+" 占领岸防炮并且以岸防炮为拓展在海岸建立防线 "
+END
+
+MISSIONOBJ:ATTACKBASE
+" 摧毁苏军海边的前哨基地 "
+END
+
+MISSIONOBJ:ATTACKBASE?chinese
+" 摧毁苏军海边的前哨基地 "
+END
+
+MISSIONOBJ:ATTACLKINOF
+" 击落来袭的基诺夫空艇和大型磁暴快艇 "
+END
+
+MISSIONOBJ:ATTACLKINOF?chinese
+" 击落来袭的基诺夫空艇和大型磁暴快艇 "
+END
+
+SCRIPT: GETRE1
+" 解救MCV1 "
+END
+
+SCRIPT: GETRE2
+" 解救MCV2 "
+END
+
+SCRIPT: LV2START
+" 建立防线 "
+END
+
+SCRIPT: WAVE1
+" 苏军舰队来袭 "
+END
+
+SCRIPT: WAVE2
+" 苏军最后攻势 "
+END
+
+SUBTITLE:EVA1
+"[0.0: 3.0]布莱顿沿岸的防守部队遭到了苏军的围攻。[3.0: 6.0]请营救他们并且建立一道防线。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 4.0]将军将指挥空军基地的部队防御苏军前哨基地的进攻。[4.0: 7.0]而你需要抵御苏军其余的登录部队。"
+END
+
+SUBTITLE:EVA3
+"[0.0: 4.0]侦测到无畏战舰！正在请求空中支援。"
+END
+
+SUBTITLE:EVA4
+"[0.0: 2.0]更多的大型磁暴快艇已经逼近！[2: 5.0]雷达侦测到大量基洛夫空艇来袭！"
+END
+

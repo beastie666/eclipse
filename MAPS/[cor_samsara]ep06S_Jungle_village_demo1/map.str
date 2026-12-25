@@ -1,0 +1,70 @@
+MAP:MAPNAME
+"[COR]A12·苏2·雨林·黄金之国" 
+END
+
+NAME:PilotSnipeSpecialPowerX
+		"射击油箱"
+End
+
+DESC:PilotSnipeSpecialPowerX
+		"精准击穿对方载具的油箱，可以瞬间对中小载具造成毁灭性的伤害或瘫痪大型载具一定时间"
+End
+
+//Sovietcommadopower
+
+      NAME:PlayerPowersovietskill1
+		"伞兵空降"
+	End
+
+    TYPE:PlayerPowersovietskill1
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill1
+		"对伟大苏维埃的信仰和荣耀的追求使得这写年轻的步兵不惧死亡地赶到前线。"
+	End
+
+      NAME:PlayerPowersovietskill2
+		"空投载具"
+	End
+
+   TYPE:PlayerPowersovietskill2
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill2
+		"钢铁洪流的一部分亦是钢铁洪流"
+	End
+
+
+MISSIONOBJ:ATTACK1
+"摧毁遗迹入口的守军 "
+END
+
+MISSIONOBJ:ATTACK2
+"摧毁神秘的金字塔 "
+END
+
+MISSIONOBJ:ATTACK3
+"摧毁超时空传送仪 "
+END
+
+MISSIONOBJ:PRO
+"保护前哨基地 "
+END
+
+MISSIONOBJ:ATTACKBOMB
+"摧毁油桶吸引守军注意 "
+END
+
+SCRIPT: ACTCHORSHOW
+"超时空传送倒计时："
+END
+
+SUBTITLE:EVA1
+"[0.0: 5.0]在这片丛林里我们侦测到了巨大的能量波动。[0.5: 10.0]有理由怀疑，这与这与欧洲战场的失利有关。[10.0: 14.0]请探查这片丛林，找出盟军在这里隐藏的秘密。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 3.0]纤夫运输机可以运输大量步兵。[3.0: 6.0]请使用这些飞行器摧毁超时空装置。"
+END

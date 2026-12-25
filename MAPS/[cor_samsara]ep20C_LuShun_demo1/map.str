@@ -1,0 +1,189 @@
+MAP:MAPNAME
+"[COR]A24·神4·旅顺港·澄海定波" 
+END
+
+
+Name:JapanEmperorMechaX
+"纳米鬼王量产机"
+End
+
+Desc:JapanEmperorMechaX
+"采用纳米工艺制造的先进战斗机甲，具备自适应重构能力，搭载多种武器模块。"
+End
+
+Type:JapanEmperorMechaX
+"先进纳米机甲"
+End
+
+
+Name:JapanKenjiMechaX
+"纳米鬼王·欧米茄"
+End
+
+Desc:JapanKenjiMechaX
+"极度危险的精英机甲单位。每一台机体内部均植入百合子复制体的大脑，用以释放高度不稳定的暴虐灵能。在完成能量充能后，可爆发出毁灭性的灵能打击，足以在瞬间摧毁成建制部队。"
+End
+
+Type:JapanKenjiMechaX
+"精英纳米机甲"
+End
+
+//celestialcommadopower
+
+      NAME:PlayerPowercelestialskill1
+		"陷阵之盾"
+	End
+
+    TYPE:PlayerPowercelestialskill1
+    "护盾/强化 "
+	End
+
+DESC:PlayerPowercelestialskill1
+		"母舰为范围内步兵提供护盾或者为已存在的护盾充能，同时护盾存在时步兵获得速度/护甲的强化，一段时间后消失。"
+	End
+
+      NAME:PlayerPowercelestialskill2
+		"古灯之侍"
+	End
+
+   TYPE:PlayerPowercelestialskill2
+    "维修无人机 "
+	End
+
+DESC:PlayerPowercelestialskill2
+		"母舰为范围内载具提供跟随的天灯。"
+	End
+
+      NAME:PlayerPowercelestialskill3
+		"战术核弹头"
+	End
+
+   TYPE:PlayerPowercelestialskill3
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowercelestialskill3
+		"巨大的弹头将在产生强烈爆炸的同时污染这块土地，这里将寸草不生。"
+	End
+
+
+      NAME:PlayerPowercelestialskill4
+		"喀秋莎火箭打击"
+	End
+
+   TYPE:PlayerPowercelestialskill4
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowercelestialskill4
+		"锁定范围内所有敌人，发射四轮集束火箭进行饱和式打击。"
+	End
+
+
+//Celcommadopower
+
+      NAME:PlayerPowercelcomandoskill1
+		" 雷法"
+	End
+
+    TYPE:PlayerPowercelcomandoskill1
+    "磁暴/控制 "
+	End
+
+DESC:PlayerPowercelcomandoskill1
+		"对目标区域载具与步兵造成磁暴伤害和EMP"
+	End
+
+      NAME:PlayerPowercelcomandoskill2
+		"业火"
+	End
+
+   TYPE:PlayerPowercelcomandoskill2
+    "火焰/清理驻军 "
+	End
+
+DESC:PlayerPowercelcomandoskill2
+		"在目标地区升起一阵猩红的烈火"
+	End
+
+      NAME:PlayerPowercelcomandoskill3
+		"青囊"
+	End
+
+   TYPE:PlayerPowercelcomandoskill3
+    "回复/范围BUFF "
+	End
+
+DESC:PlayerPowercelcomandoskill3
+		"生成治疗与增益光圈，回复周围友军生命并且增加周围友军与自己的移速和攻击力"
+	End
+
+
+      NAME:PlayerPowercelcomandoskill4
+		"陨星"
+	End
+
+   TYPE:PlayerPowercelcomandoskill4
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowercelcomandoskill4
+		"在目标区域随机落下几颗陨落的质子星"
+	End
+
+NAME:plantedestructioncannon
+"日耀棱镜"
+END
+
+TYPE:plantedestructioncannon
+"终极武器"
+END
+
+DESC:plantedestructioncannon
+"向地面注入巨大的能量，破坏下方的一切"
+END
+
+Name:DUMMY_DRAGONSHIP
+"青龙歼星舰"
+END
+
+
+MISSIONOBJ:ATTACK
+		"摧毁帝国指挥所"
+End
+
+MISSIONOBJ:CAP
+		"夺回沿岸基地"
+End
+
+MISSIONOBJ:PRO
+		"所有母舰不可被全部摧毁"
+End
+
+SCRIPT: ENEMYREINFORCE
+"达朗舰队抵达时间："
+END
+
+SCRIPT: ENEMYREINFORCECOME
+"达朗舰队即将抵达"
+END
+
+SUBTITLE:Adjutant
+"[0.0: 3.2]小小副官：日军已经控制了旅顺港呢。[3.2: 8.0]小小这就派遣朱雀对地攻击机中队升空，[8.0: 12.0]咱们尽快夺回港口、建好防线吧。"
+END
+
+SUBTITLE:Dalang1
+"[0.0: 8.3]达朗：你们引以为傲的神州，不过是本座穿越时空时无意间扬起的尘埃所化。[8.3: 13.6]而我的先锋舰队，已经伴随这场风暴抵达了。"
+END
+
+SUBTITLE:Mothership
+"[0.0: 4.3]小小副官：神州母舰充能完成，轨道锁定确认。[4.3: 7.2]母舰跳跃至战场核心啦，[7.2: 10.9]全体单位掩护母舰，反攻开始。"
+END
+
+SUBTITLE:Dalang2
+"[0.0: 2.9]达朗：以为这样就能扭转局势？[2.9: 6.9]我的灵能机甲部队已经整装待发，[6.9: 11.7]你们很快会明白——一切抵抗都是徒劳。"
+END
+
+SUBTITLE:Dalang3
+"[0.0: 4.3]达朗：可笑。你们拼尽全力换来的这一幕，[4.3: 10.4]本座在穿越时间之河中早已看到了注定失败的结局。[10.4: 13.1]你们的努力毫无意义，[13.1: 16.3]神州……从来就没有未来。"
+END

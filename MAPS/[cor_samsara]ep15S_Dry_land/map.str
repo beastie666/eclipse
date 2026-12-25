@@ -1,0 +1,514 @@
+MAP:MAPNAME
+"[COR]A19·苏8·库伦戈壁·耀斑迫近" 
+END
+
+NAME:PilotSnipeSpecialPowerX
+		"射击油箱"
+End
+
+DESC:PilotSnipeSpecialPowerX
+		"精准击穿对方载具的油箱，可以瞬间对中小载具造成毁灭性的伤害或瘫痪大型载具一定时间"
+End
+
+
+// Reaper
+	
+	Name:SovietHeavyWalkerVehicle
+		"收割机甲"
+	End
+	
+	Desc:SovietHeavyWalkerVehicle
+		"体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。"
+	End
+	
+	Type:SovietHeavyWalkerVehicle
+		"反装甲/反飞行器机甲"
+	End
+	
+	Name:SovietHeavyWalkerDeployedTurret
+		"Reaper Turret"
+	End
+	
+	Desc:SovietHeavyWalkerDeployedTurret
+		"Legless and entrenched, these failed prototypes still can deal death to whatever draws near."
+	End
+	
+	Type:SovietHeavyWalkerDeployedTurret
+		"Advanced Base Defense"
+	End
+	
+	Name:LeapDeploySpecialPowerX
+		"机甲重跃"
+	End
+	
+	Desc:LeapDeploySpecialPowerX
+		"收割机甲弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+	
+	DialogEvent:MSIn_Reaper1
+		"*收割机甲是体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。他们的特殊技能是将自己弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+
+
+
+
+
+
+// Desolator
+	
+Name:SovietDesolatorInfantryX
+		"辐射工兵"
+	End
+	
+	Desc:SovietDesolatorInfantryX
+		"厚重的防化服保护着这些虐杀者，使他们免于受到自己作为武器使用的恐怖毒剂伤害。"
+	End
+	
+	Type:SovietDesolatorInfantryX
+		"高级反步兵单位"
+	End
+	
+	Name:DesolatorWeaponModeX
+		"粘液球模式"
+	End
+	
+	Desc:DesolatorWeaponModeX
+		"切换至发射能腐蚀装甲的污秽粘液球。配合死亡喷雾使用效果最佳。"
+	End
+	
+	Name:DesolatorWeaponModeOffX
+		"死亡喷雾模式"
+	End
+	
+	Desc:DesolatorWeaponModeOffX
+		"切换回喷射有毒液体流，可溶解血肉与骨骼。"
+	End
+	
+	DialogEvent:MSIn_Desolator1
+		"*辐射工兵是使用储存在防化服内致命毒剂作战的重型步兵。他们既可以向步兵喷洒毒素，也可以切换至粘液球模式，向车辆发射爆炸性的腐蚀酸液球。他们的喷雾还能清除敌方驻军。"
+	End
+
+// SovietDesolatorInfantry_FIRE
+	
+Name:SovietDesolatorInfantry_FIRE
+		"苏指——猩红动力装甲"
+	End
+	
+	Desc:SovietDesolatorInfantry_FIRE
+		"厚重的装甲保护着苏指，使他可以在战场上用喷火器和电浆炮大杀四方。"
+	End
+	
+	Type:SovietDesolatorInfantry_FIRE
+		"特种兵"
+	End
+	
+	Name:DesolatorFIREWeaponMode
+		"电浆炮模式"
+	End
+	
+	Desc:DesolatorFIREWeaponMode
+		"切换至发射能焚毁装甲与飞行器的电浆球。反装甲/对空"
+	End
+	
+	Name:DesolatorFIREWeaponModeOff
+		"烈焰喷射器模式"
+	End
+	
+	Desc:DesolatorFIREWeaponModeOff
+		"切换回烈焰喷射器，可以反驻军与一切地面单位。"
+	End
+	
+	DialogEvent:MSIn_DesolatorFIRE1
+		"*没错，苏指以前就是干这个的。"
+	End
+
+//Sovietcommadopower
+
+      NAME:PlayerPowersovietskill1
+		"伞兵空降"
+	End
+
+    TYPE:PlayerPowersovietskill1
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill1
+		"对伟大苏维埃的信仰和荣耀的追求使得这写年轻的步兵不惧死亡地赶到前线。"
+	End
+
+      NAME:PlayerPowersovietskill2
+		"空投载具"
+	End
+
+   TYPE:PlayerPowersovietskill2
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill2
+		"钢铁洪流的一部分亦是钢铁洪流"
+	End
+
+      NAME:PlayerPowersovietskill3
+		"战术核弹头"
+	End
+
+   TYPE:PlayerPowersovietskill3
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowersovietskill3
+		"巨大的弹头将在产生强烈爆炸的同时污染这块土地，这里将寸草不生。"
+	End
+
+
+      NAME:PlayerPowersovietskill4
+		"喀秋莎火箭打击"
+	End
+
+   TYPE:PlayerPowersovietskill4
+    "空袭/范围伤害 "
+	End
+
+
+      NAME:PlayerPowersovietskill5
+		"生化死雨"
+	End
+
+   TYPE:PlayerPowersovietskill5
+    "持续范围伤害/DEBUFF "
+	End
+
+DESC:PlayerPowersovietskill5
+		"利用卫星与化学导弹人造化学雨云降下生化酸雨，这类酸液能够融化血肉腐蚀装甲与建筑，可以给一座城市带来毁灭。"
+	End
+DESC:PlayerPowersovietskill4
+		"锁定范围内所有敌人，发射四轮集束火箭进行饱和式打击。"
+	End
+
+
+      NAME:PlayerPowersovietskill5
+		"生化死雨"
+	End
+
+   TYPE:PlayerPowersovietskill5
+    "持续范围伤害/DEBUFF "
+	End
+
+DESC:PlayerPowersovietskill5
+		"利用卫星与化学导弹人造化学雨云降下生化酸雨，这类酸液能够融化血肉腐蚀装甲与建筑，可以给一座城市带来毁灭。"
+	End
+
+
+
+NAME:PilotSnipeSpecialPowerX
+		"射击油箱"
+End
+
+DESC:PilotSnipeSpecialPowerX
+		"精准击穿对方载具的油箱，可以瞬间对中小载具造成毁灭性的伤害或瘫痪大型载具一定时间"
+End
+
+
+// Reaper
+	
+	Name:SovietHeavyWalkerVehicle
+		"收割机甲"
+	End
+	
+	Desc:SovietHeavyWalkerVehicle
+		"体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。"
+	End
+	
+	Type:SovietHeavyWalkerVehicle
+		"反装甲/反飞行器机甲"
+	End
+	
+	Name:SovietHeavyWalkerDeployedTurret
+		"Reaper Turret"
+	End
+	
+	Desc:SovietHeavyWalkerDeployedTurret
+		"Legless and entrenched, these failed prototypes still can deal death to whatever draws near."
+	End
+	
+	Type:SovietHeavyWalkerDeployedTurret
+		"Advanced Base Defense"
+	End
+	
+	Name:LeapDeploySpecialPowerX
+		"机甲重跃"
+	End
+	
+	Desc:LeapDeploySpecialPowerX
+		"收割机甲弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+	
+	DialogEvent:MSIn_Reaper1
+		"*收割机甲是体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。他们的特殊技能是将自己弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+
+
+
+
+
+
+// Desolator
+	
+Name:SovietDesolatorInfantryX
+		"辐射工兵"
+	End
+	
+	Desc:SovietDesolatorInfantryX
+		"厚重的防化服保护着这些虐杀者，使他们免于受到自己作为武器使用的恐怖毒剂伤害。"
+	End
+	
+	Type:SovietDesolatorInfantryX
+		"高级反步兵单位"
+	End
+	
+	Name:DesolatorWeaponModeX
+		"粘液球模式"
+	End
+	
+	Desc:DesolatorWeaponModeX
+		"切换至发射能腐蚀装甲的污秽粘液球。配合死亡喷雾使用效果最佳。"
+	End
+	
+	Name:DesolatorWeaponModeOffX
+		"死亡喷雾模式"
+	End
+	
+	Desc:DesolatorWeaponModeOffX
+		"切换回喷射有毒液体流，可溶解血肉与骨骼。"
+	End
+	
+	DialogEvent:MSIn_Desolator1
+		"*辐射工兵是使用储存在防化服内致命毒剂作战的重型步兵。他们既可以向步兵喷洒毒素，也可以切换至粘液球模式，向车辆发射爆炸性的腐蚀酸液球。他们的喷雾还能清除敌方驻军。"
+	End
+
+// SovietDesolatorInfantry_FIRE
+	
+Name:SovietDesolatorInfantry_FIRE
+		"苏指——猩红动力装甲"
+	End
+	
+	Desc:SovietDesolatorInfantry_FIRE
+		"厚重的装甲保护着苏指，使他可以在战场上用喷火器和电浆炮大杀四方。"
+	End
+	
+	Type:SovietDesolatorInfantry_FIRE
+		"特种兵"
+	End
+	
+	Name:DesolatorFIREWeaponMode
+		"电浆炮模式"
+	End
+	
+	Desc:DesolatorFIREWeaponMode
+		"切换至发射能焚毁装甲与飞行器的电浆球。反装甲/对空"
+	End
+	
+	Name:DesolatorFIREWeaponModeOff
+		"烈焰喷射器模式"
+	End
+	
+	Desc:DesolatorFIREWeaponModeOff
+		"切换回烈焰喷射器，可以反驻军与一切地面单位。"
+	End
+	
+	DialogEvent:MSIn_DesolatorFIRE1
+		"*没错，苏指以前就是干这个的。"
+	End
+
+
+
+
+
+
+
+
+MISSIONOBJ:FLAK_TROOP
+"完善防空阵地"
+END
+
+MISSIONOBJ:REPAIR_TOWER
+"恢复老旧的胡杨防空系统"
+END
+
+MISSIONOBJ:COUNTRY_LINE
+"击溃越界的神州边防武装"
+END
+
+MISSIONOBJ:BOMER_CRISIS
+"阻止敌人的轰炸机越过防线"
+END
+
+MISSIONOBJ:ENGAGE_STAGE
+"消灭神州在边境的威胁"
+END
+
+MISSIONOBJ:CATCH_ENEMY
+"消灭或抓捕神州指挥官"
+END
+
+SCRIPT: FLAK
+"你的防空火力："
+END
+
+SCRIPT: BOMER
+"敌人的轰炸机越界数量："
+END
+
+SCRIPT: TEST_BOMER
+"飞行波次："
+END
+
+SCRIPT: TIMER
+"轰炸部队预期突击时间："
+END
+
+SCRIPT: FLOWERHOUSE01
+"监控画面：研究人员遭到枪击"
+END
+
+SCRIPT: FLOWERHOUSE02
+"监控画面：年轻的战士倒在田野中"
+END
+
+SCRIPT: FLOWERHOUSE03
+"仅音频：女性的声音试图阻拦谁，而后一声枪响"
+END
+
+SCRIPT: FLOWERHOUSE04
+"一份巡逻报告，完整记录了出发前的一切准备情况\n在末尾处以不同的字迹写着：全员罹难"
+END
+
+SCRIPT: AID
+"SBAI卖掉了关键建筑"
+END
+
+
+
+SUBTITLE:EVA1
+"[0.0: 4.0]副官：\n不久前，库可夫将军接到密报，声称神州部队正在着手对祖国采取行动[4.0: 2.0]将军特别指派您来此探明情况，并承诺会在恰当时机给予协助[8.0: 2.0]保持警惕指挥官，这是您未曾面对过的对手"
+END
+
+SUBTITLE:EVA2
+"[0.0: 4.0]神州指挥官：\n这只是一次提醒，年轻人，希望你不要当作耳旁风[4.0: 2.0]如果你只是来替那些懦夫收尸，那现在就可以滚了[8.0: 3.0]我们会替你把他们的骨灰洒回苏俄土地的"
+END
+
+SUBTITLE:EVA3
+"[0.0: 4.0]副官：\n情报明晰了指挥官，神州正在组织针对苏联境内多个目标的轰炸行动[3.0: 4.0]你需要捍卫祖国的领土[4.0: 3.0]特别建议您准备组织足够数量的拦截部队！"
+END
+
+SUBTITLE:EVA4
+"[0.0: 4.0]副官：\n已确认附近遗留的部分发射架[2.0: 4.0]修复这些导弹系统，能够极大地增强我们的拦截力量"
+END
+
+SUBTITLE:EVA5
+"[0.0: 4.0]神州指挥官：\n看来你执意要为屠夫辩解[2.0: 4.0]无妨，我会送你去和那群畜生团聚的"
+END
+
+SUBTITLE:EVA6
+"[0.0: 4.0]副官：\n警告，敌人的轰炸中队已经开始突袭[2.0: 6.0]请务必尽可能拦截所有目标"
+END
+
+SUBTITLE:EVA6A
+"[2.0: 4.0]副官：\n警告，有轰炸机越界了[4.0: 6.0]库可夫将军不会希望看到这种结果的"
+END
+
+SUBTITLE:EVA6B
+"[0.0: 4.0]副官：\n敌军的轰炸计划不会轻易中断，您应该从根源上解决问题[4.0: 6.0]向南推进，摧毁敌人的空军基地"
+END
+
+SUBTITLE:EVA6C
+"[0.0: 4.0]副官：\n增援的机动化打击部队到达！相应军备调用资格已恢复。"
+END
+
+SUBTITLE:EVA6D
+"[0.0: 4.0]副官：\n增援的机动化打击部队到达，相应军备调用资格已恢复[4.0: 6.0]您现在可以使用胡杨防空导弹系统了，它拥有更为高效的地空对抗火力"
+END
+
+SUBTITLE:EVA6F
+"[4.0: 6.0]副官：\n您现在可以建设更多胡杨防空导弹系统了，它拥有强大的地空对抗火力"
+END
+
+SUBTITLE:EVA6G
+"[4.0: 6.0]副官：\n更多的轰炸机已被标记，做好准备"
+END
+
+SUBTITLE:EVA7
+"[0.0: 4.0]副官：\n敌人的前进基地已经暴露，一举解决他们！"
+END
+
+SUBTITLE:EVA7A
+"[0.0: 4.0]神州指挥官：\n没想到你倒有些本事[6.0: 4.0]来吧，看来今天势必不死不休"
+END
+
+SUBTITLE:EVA7B
+"[2.0: 4.0]神州指挥官：\n我期待你的进一步行动，而不是为了一两个士兵的性命就畏手畏脚"
+END
+
+SUBTITLE:EVA7C
+"[2.0: 4.0]神州指挥官：\n你的战术远没有那位将军那样狠辣[6.0: 8.0]怎么？是在瞧不起我吗？"
+END
+
+SUBTITLE:EVA8
+"[2.0: 4.0]副官：\n娜塔莎已归队，她带来了总理亲自授权的苏军最新攻击机项目！请查收[6.0: 6.0]总理亲自授予你一批资金，他希望你能有更加惊艳的表现"
+END
+
+SUBTITLE:EVA9
+"[2.0: 4.0]副官：\n警告，大量敌军渗透力量已经开始行动"
+END
+
+SUBTITLE:EVA10
+"[2.0: 4.0]副官：\n已经定位到敌军指挥官的位置[5.0: 8.0]指挥官，如果能抓到他，或许能提早结束这场危机？"
+END
+
+SUBTITLE:EVA11
+"[2.0: 2.0]神州指挥官：\n你太天真了孩子[4.0: 4.0]或许你确实和那位将军不一样，但我已经没有筹码可赌了"
+END
+
+SUBTITLE:EVA11B
+"[0.0: 2.0]神州指挥官：\n看起来你终于拼凑出了些什么[4.0: 4.0]但这真相可是会把一切都烧毁殆尽，你还要选择直视它吗？"
+END
+
+SUBTITLE:EVA11C
+"[0.0: 2.0]库可夫将军：\n你到底在等什么？[2.0: 4.0]这么点小事还需要我亲自出手？[4.0: 4.0]看来我得重新考虑你是否值得这份荣誉了[9.0: 4.0]副官：\n神州战地指挥官已确认阵亡"
+END
+
+SUBTITLE:EVA12A
+"[0.0: 2.0]副官：\n神州战地指挥官已被消灭"
+END
+
+SUBTITLE:EVA12B
+"[2.0: 4.0]副官：\n神州战地指挥官已经阵亡[4.0: 6.0]警告，这是陷阱"
+END
+
+SUBTITLE:EVA13A
+"[0.0: 2.0]副官：\n西南侧的前进基地已被摧毁"
+END
+
+SUBTITLE:EVA13B
+"[0.0: 2.0]副官：\n东北侧的神州前进基地已清理完成"
+END
+
+SUBTITLE:EVA13C
+"[0.0: 2.0]副官：\n南侧神州空军基地已清空"
+END
+
+SUBTITLE:EVA14A
+"[0.0: 2.0]任务完成评级：完美\n副官：\n所有敌人都被驱逐了，危机解除，行动圆满完成！"
+END
+
+SUBTITLE:EVA14B
+"[0.0: 2.0]任务完成评级：艰难\n库可夫将军：\n怎么才做到这种程度？[2.0: 6.0]我可是对你满怀期待的[3.0: 6.0]可真令我失望。"
+END
+
+SUBTITLE:EVA14C
+"[0.0: 2.0]副官：\n大量战略目标遭到破坏，库可夫将军已终止本次行动！"
+END
+
+DIALOGEVENT:Seva_CritStrucLost
+"一架敌方轰炸机已越过防线"
+END

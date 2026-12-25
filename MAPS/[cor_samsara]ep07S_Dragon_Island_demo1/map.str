@@ -1,0 +1,245 @@
+MAP:MAPNAME
+"[COR]A13·苏3·龙之岛·远东的赠礼" 
+END
+
+MISSIONOBJ:ATTACK1
+"摧毁矿场周围的守军 "
+END
+
+MISSIONOBJ:ATTACK2
+"摧毁神州的小规模驻军 "
+END
+
+MISSIONOBJ:ATTACKRADAR
+"摧毁远距离雷达使决胜中队失效 "
+END
+
+MISSIONOBJ:GATHER
+"积累足够的资源，让指挥部派出舰队 "
+END
+
+NAME:PilotSnipeSpecialPowerX
+		"射击油箱"
+End
+
+DESC:PilotSnipeSpecialPowerX
+		"精准击穿对方载具的油箱，可以瞬间对中小载具造成毁灭性的伤害或瘫痪大型载具一定时间"
+End
+
+
+// Reaper
+	
+	Name:SovietHeavyWalkerVehicle
+		"收割机甲"
+	End
+	
+	Desc:SovietHeavyWalkerVehicle
+		"体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。"
+	End
+	
+	Type:SovietHeavyWalkerVehicle
+		"反装甲/反飞行器机甲"
+	End
+	
+	Name:SovietHeavyWalkerDeployedTurret
+		"Reaper Turret"
+	End
+	
+	Desc:SovietHeavyWalkerDeployedTurret
+		"Legless and entrenched, these failed prototypes still can deal death to whatever draws near."
+	End
+	
+	Type:SovietHeavyWalkerDeployedTurret
+		"Advanced Base Defense"
+	End
+	
+	Name:LeapDeploySpecialPowerX
+		"机甲重跃"
+	End
+	
+	Desc:LeapDeploySpecialPowerX
+		"收割机甲弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+	
+	DialogEvent:MSIn_Reaper1
+		"*收割机甲是体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。他们的特殊技能是将自己弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+
+
+
+
+
+
+// Desolator
+	
+Name:SovietDesolatorInfantryX
+		"辐射工兵"
+	End
+	
+	Desc:SovietDesolatorInfantryX
+		"厚重的防化服保护着这些虐杀者，使他们免于受到自己作为武器使用的恐怖毒剂伤害。"
+	End
+	
+	Type:SovietDesolatorInfantryX
+		"高级反步兵单位"
+	End
+	
+	Name:DesolatorWeaponModeX
+		"粘液球模式"
+	End
+	
+	Desc:DesolatorWeaponModeX
+		"切换至发射能腐蚀装甲的污秽粘液球。配合死亡喷雾使用效果最佳。"
+	End
+	
+	Name:DesolatorWeaponModeOffX
+		"死亡喷雾模式"
+	End
+	
+	Desc:DesolatorWeaponModeOffX
+		"切换回喷射有毒液体流，可溶解血肉与骨骼。"
+	End
+	
+	DialogEvent:MSIn_Desolator1
+		"*辐射工兵是使用储存在防化服内致命毒剂作战的重型步兵。他们既可以向步兵喷洒毒素，也可以切换至粘液球模式，向车辆发射爆炸性的腐蚀酸液球。他们的喷雾还能清除敌方驻军。"
+	End
+
+// SovietDesolatorInfantry_FIRE
+	
+Name:SovietDesolatorInfantry_FIRE
+		"苏指——猩红动力装甲"
+	End
+	
+	Desc:SovietDesolatorInfantry_FIRE
+		"厚重的装甲保护着苏指，使他可以在战场上用喷火器和电浆炮大杀四方。"
+	End
+	
+	Type:SovietDesolatorInfantry_FIRE
+		"特种兵"
+	End
+	
+	Name:DesolatorFIREWeaponMode
+		"电浆炮模式"
+	End
+	
+	Desc:DesolatorFIREWeaponMode
+		"切换至发射能焚毁装甲与飞行器的电浆球。反装甲/对空"
+	End
+	
+	Name:DesolatorFIREWeaponModeOff
+		"烈焰喷射器模式"
+	End
+	
+	Desc:DesolatorFIREWeaponModeOff
+		"切换回烈焰喷射器，可以反驻军与一切地面单位。"
+	End
+	
+	DialogEvent:MSIn_DesolatorFIRE1
+		"*没错，苏指以前就是干这个的。"
+	End
+
+//Sovietcommadopower
+
+      NAME:PlayerPowersovietskill1
+		"伞兵空降"
+	End
+
+    TYPE:PlayerPowersovietskill1
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill1
+		"对伟大苏维埃的信仰和荣耀的追求使得这写年轻的步兵不惧死亡地赶到前线。"
+	End
+
+      NAME:PlayerPowersovietskill2
+		"空投载具"
+	End
+
+   TYPE:PlayerPowersovietskill2
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill2
+		"钢铁洪流的一部分亦是钢铁洪流"
+	End
+
+      NAME:PlayerPowersovietskill3
+		"空投载具"
+	End
+
+   TYPE:PlayerPowersovietskill3
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill3
+		"钢铁洪流的一部分亦是钢铁洪流"
+	End
+
+      NAME:PlayerPowersovietskill4
+		"战术核弹头"
+	End
+
+   TYPE:PlayerPowersovietskill4
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowersovietskill4
+		"巨大的弹头将在产生强烈爆炸的同时污染这块土地，这里将寸草不生。"
+	End
+
+
+
+SCRIPT: MONEYGASSHOW
+"一阶段目标 : 180000 部队资源与存储总量 :  "
+END
+
+SCRIPT: MONEYGASSHOW1
+"二阶段目标 : 250000 部队资源与存储总量 :  "
+END
+
+SCRIPT: MONEYGASSHOW2
+"三阶段目标 : 370000 达成后日军增援会被舰队截断 。部队资源与存储总量 :  "
+END
+
+
+SCRIPT: P2OP
+"盟友拓展了一处气矿，可以去建造矿场"
+END
+
+SCRIPT: FINALX1
+"决胜中队攻击倒计时1："
+END
+
+SCRIPT: FINALX2
+"决胜中队攻击倒计时2："
+END
+
+SCRIPT: NATASHANEWSKILL
+"娜塔莎获得新的支援技能"
+END
+
+SCRIPT: NATASHANEWSKILL
+"娜塔莎获得新的支援技能"
+END
+
+SCRIPT: VACUM
+"娜塔莎获取战术核弹发射引导权限"
+END
+
+SUBTITLE:EVA1
+"[0.0: 4.0]帝国在这片岛屿开采了大量气矿。[4.0: 8.0]你将代表苏维埃夺取气矿的所有权。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 3.0]每当你采集到足够的资源，[3.0: 7.0]指挥处会给予新的单位与支援授权。"
+END
+
+SUBTITLE:EVA3
+"[0.0: 3.0]检测到神州的小规模驻军，[3.0: 7.0]必须击败这把守出海口的部队才能把资源安全运输回俄罗斯。"
+END
+
+SUBTITLE:EVA4
+"[0.0: 3.0]已授权战术核弹。[3.0: 7.0]可以指挥娜塔莎在指定位置释放。"
+END
+

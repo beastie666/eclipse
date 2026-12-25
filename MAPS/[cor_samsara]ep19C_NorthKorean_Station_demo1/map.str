@@ -1,0 +1,246 @@
+MAP:MAPNAME
+"[COR]A23·神3·北朝鲜·重机蹂躏" 
+END
+
+
+Name:JapanEmperorMechaX
+"纳米鬼王量产机"
+End
+
+Desc:JapanEmperorMechaX
+"采用纳米工艺制造的先进战斗机甲，具备自适应重构能力，搭载多种武器模块。"
+End
+
+Type:JapanEmperorMechaX
+"先进纳米机甲"
+End
+
+
+Name:JapanKenjiMechaX
+"纳米鬼王·欧米茄"
+End
+
+Desc:JapanKenjiMechaX
+"极度危险的精英机甲单位。每一台机体内部均植入百合子复制体的大脑，用以释放高度不稳定的暴虐灵能。在完成能量充能后，可爆发出毁灭性的灵能打击，足以在瞬间摧毁成建制部队。"
+End
+
+Type:JapanKenjiMechaX
+"精英纳米机甲"
+End
+
+//celestialcommadopower
+
+      NAME:PlayerPowercelestialskill1
+		"陷阵之盾"
+	End
+
+    TYPE:PlayerPowercelestialskill1
+    "护盾/强化 "
+	End
+
+DESC:PlayerPowercelestialskill1
+		"母舰为范围内步兵提供护盾或者为已存在的护盾充能，同时护盾存在时步兵获得速度/护甲的强化，一段时间后消失。"
+	End
+
+      NAME:PlayerPowercelestialskill2
+		"古灯之侍"
+	End
+
+   TYPE:PlayerPowercelestialskill2
+    "维修无人机 "
+	End
+
+DESC:PlayerPowercelestialskill2
+		"母舰为范围内载具提供跟随的天灯。"
+	End
+
+      NAME:PlayerPowercelestialskill3
+		"战术核弹头"
+	End
+
+   TYPE:PlayerPowercelestialskill3
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowercelestialskill3
+		"巨大的弹头将在产生强烈爆炸的同时污染这块土地，这里将寸草不生。"
+	End
+
+
+      NAME:PlayerPowercelestialskill4
+		"喀秋莎火箭打击"
+	End
+
+   TYPE:PlayerPowercelestialskill4
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowercelestialskill4
+		"锁定范围内所有敌人，发射四轮集束火箭进行饱和式打击。"
+	End
+
+
+//Celcommadopower
+
+      NAME:PlayerPowercelcomandoskill1
+		" 雷法"
+	End
+
+    TYPE:PlayerPowercelcomandoskill1
+    "磁暴/控制 "
+	End
+
+DESC:PlayerPowercelcomandoskill1
+		"对目标区域载具与步兵造成磁暴伤害和EMP"
+	End
+
+      NAME:PlayerPowercelcomandoskill2
+		"业火"
+	End
+
+   TYPE:PlayerPowercelcomandoskill2
+    "火焰/清理驻军 "
+	End
+
+DESC:PlayerPowercelcomandoskill2
+		"在目标地区升起一阵猩红的烈火"
+	End
+
+      NAME:PlayerPowercelcomandoskill3
+		"青囊"
+	End
+
+   TYPE:PlayerPowercelcomandoskill3
+    "回复/范围BUFF "
+	End
+
+DESC:PlayerPowercelcomandoskill3
+		"生成治疗与增益光圈，回复周围友军生命并且增加周围友军与自己的移速和攻击力"
+	End
+
+
+      NAME:PlayerPowercelcomandoskill4
+		"陨星"
+	End
+
+   TYPE:PlayerPowercelcomandoskill4
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowercelcomandoskill4
+		"在目标区域随机落下几颗陨落的质子星"
+	End
+
+
+
+ NAME:PlayerPowercelcomandoshipskill4
+		"囹圄"
+	End
+
+   TYPE:PlayerPowercelcomandoshipskill4
+    "控制 "
+	End
+
+DESC:PlayerPowercelcomandoshipskill4
+		"在目标区域落下小型压制立场，并且让立场内潜艇上浮"
+	End
+
+
+
+      NAME:PlayerPowercelcomandoskill5
+		"星链"
+	End
+
+   TYPE:PlayerPowercelcomandoskill5
+    "远距离炮击 "
+	End
+
+DESC:PlayerPowercelcomandoskill5
+		"为目标范围内友军的莲灯和天灯注入能量，每个向周围的敌人射去三发量子炮"
+	End
+
+
+      NAME:PlayerPowercelcomandoskill6
+		"覆海"
+	End
+
+   TYPE:PlayerPowercelcomandoskill6
+    "线形伤害 "
+	End
+
+DESC:PlayerPowercelcomandoskill6
+		"向目标方向发处一束聚能声波，给路径上敌方船只重创。"
+	End
+
+NAME:plantedestructioncannon
+"日耀棱镜"
+END
+
+TYPE:plantedestructioncannon
+"终极武器"
+END
+
+DESC:plantedestructioncannon
+"向地面注入巨大的能量，破坏下方的一切"
+END
+
+Name:DUMMY_DRAGONSHIP
+"青龙歼星舰"
+END
+
+
+MISSIONOBJ:ATTACKTRAINS
+		"摧毁核动力装甲列车"
+End
+
+MISSIONOBJ:ATTACKTURRENTX
+		"摧毁巨型电力中枢瘫痪区域供电"
+End
+
+MISSIONOBJ:ATTACKJAPAN
+		"击败反叛的帝国部队"
+End
+
+MISSIONOBJ:ATTACKMAINTARGET
+		"摧毁苏军指挥所"
+End
+
+SCRIPT: ENEMYREINFORCE
+"达朗舰队抵达时间："
+END
+
+SCRIPT: ENEMYREINFORCECOME
+"达朗舰队即将抵达"
+END
+
+SUBTITLE:EVA_IMPERIAL_SURPRISE_ASSAULT
+"[0.0: 3.4]小小副官：少将军，紧急情报！日军毫无征兆地向我军防线发动突袭！[3.4: 8.5]沿岸多处港口几乎同时遭到帝国舰队与登陆部队攻击，[8.5: 13.2]这是一场蓄谋已久的全面背叛，请立刻组织部队应对进攻！"
+END
+
+SUBTITLE:EVA_SOVIET_NUCLEAR_ARMORED_TRAIN
+"[0.0: 3.6]小小副官：少将军，侦测到超重型热源正在高速接近战区！[3.6: 8.8]确认目标——苏军战争核动力装甲列车已经入场！[8.8: 14.2]它的装甲厚度与能量反应远超常规单位，请立即分散部队，避免正面承受其火力碾压！"
+END
+
+SUBTITLE:EVA_RAIL_DISPATCH_STATION_CAPTURED
+"[0.0: 3.4]小小副官：少将军，铁轨调度站已完全纳入我军控制！[3.4: 8.2]敌军的运输节奏被彻底打断，前线装甲集群也失去了继续推进的命脉。[8.2: 13.4]您做得太漂亮了！小小就知道，少将军一定能把这条钢铁巨脉夺回来！"
+END
+
+SUBTITLE:EVA_KUKOV_RAIL_STATION_TAUNT
+"[0.0: 3.6]库可夫：哼……神州的小虫子，竟敢把手伸到我的铁轨调度站来？[3.6: 8.8]你以为摧毁了我的发射基地，就能撼动苏维埃的钢铁洪流吗？[8.8: 14.0]可笑。我要把你的部队碾碎在铁轨上，让你亲眼看着这片港区重新变成废墟！"
+END
+
+SUBTITLE:EVA_KUKOV_EMPIRE_BETRAYAL_TAUNT
+"[0.0: 3.8]库可夫：看见了吗，神州的少将军？你所谓的附属国，已经把刀插进了你的背后！[3.8: 8.9]帝国舰队现在与苏维埃并肩作战[8.9: 14.6]真是可悲。等你的港口燃烧殆尽，我会让你明白！"
+END
+
+SUBTITLE:EVA_KUKOV_NUCLEAR_TRAIN_ENTRANCE
+"[0.0: 3.8]库可夫：听见了吗？那不是雷声，是苏维埃钢铁心脏的轰鸣！[3.8: 9.0]“巨兽”已经碾入战场，它的反应堆会把你们的防线烧成灰烬！[9.0: 14.8]颤抖吧，神州的蝼蚁。你的士兵、堡垒和港口，都将在这条核能铁轨下化为尘埃！"
+END
+
+SUBTITLE:EVA_KUKOV_DEFEATED_RETREAT
+"[0.0: 3.6]库可夫：不可能……我的钢铁巨兽.......一切都被你们毁了！[3.6: 8.4]别以为这就是胜利，这场战役的失败，都是无能的帝国懦夫的错！[8.4: 13.8]撤退……全线撤退！但记住，我会回来，把今天的耻辱连本带利碾碎在你面前！"
+END
+
+SUBTITLE:EVA_DALANG_BETRAYAL_MANDATE
+"[0.0: 3.8]达朗：神州的将军，你们所谓的神州，从一开始就是一个错误。[3.8: 8.8]错误的国号，错误的秩序，错误地妄称自己承载天命。[8.8: 14.6]天命从不属于僭越之人，而属于能够重塑世界的帝国。这之后，我们会替天命纠正这一切。"
+END

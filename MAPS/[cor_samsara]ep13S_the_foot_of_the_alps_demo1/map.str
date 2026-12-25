@@ -1,0 +1,295 @@
+MAP:MAPNAME
+"[COR]A16·苏6·阿尔卑斯山·雪锋破麓" 
+END
+
+
+NAME:PilotSnipeSpecialPowerX
+		"射击油箱"
+End
+
+DESC:PilotSnipeSpecialPowerX
+		"精准击穿对方载具的油箱，可以瞬间对中小载具造成毁灭性的伤害或瘫痪大型载具一定时间"
+End
+
+
+// Reaper
+	
+	Name:SovietHeavyWalkerVehicle
+		"收割机甲"
+	End
+	
+	Desc:SovietHeavyWalkerVehicle
+		"体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。"
+	End
+	
+	Type:SovietHeavyWalkerVehicle
+		"反装甲/反飞行器机甲"
+	End
+	
+	Name:SovietHeavyWalkerDeployedTurret
+		"Reaper Turret"
+	End
+	
+	Desc:SovietHeavyWalkerDeployedTurret
+		"Legless and entrenched, these failed prototypes still can deal death to whatever draws near."
+	End
+	
+	Type:SovietHeavyWalkerDeployedTurret
+		"Advanced Base Defense"
+	End
+	
+	Name:LeapDeploySpecialPowerX
+		"机甲重跃"
+	End
+	
+	Desc:LeapDeploySpecialPowerX
+		"收割机甲弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+	
+	DialogEvent:MSIn_Reaper1
+		"*收割机甲是体型更大、更凶悍的镰刀机甲的亲戚，他们能扛动身上所有的火箭弹和榴弹。他们的特殊技能是将自己弹射出去，用自己庞大的钢铁之躯震击目标。"
+	End
+
+
+
+
+
+
+// Desolator
+	
+Name:SovietDesolatorInfantryX
+		"辐射工兵"
+	End
+	
+	Desc:SovietDesolatorInfantryX
+		"厚重的防化服保护着这些虐杀者，使他们免于受到自己作为武器使用的恐怖毒剂伤害。"
+	End
+	
+	Type:SovietDesolatorInfantryX
+		"高级反步兵单位"
+	End
+	
+	Name:DesolatorWeaponModeX
+		"粘液球模式"
+	End
+	
+	Desc:DesolatorWeaponModeX
+		"切换至发射能腐蚀装甲的污秽粘液球。配合死亡喷雾使用效果最佳。"
+	End
+	
+	Name:DesolatorWeaponModeOffX
+		"死亡喷雾模式"
+	End
+	
+	Desc:DesolatorWeaponModeOffX
+		"切换回喷射有毒液体流，可溶解血肉与骨骼。"
+	End
+	
+	DialogEvent:MSIn_Desolator1
+		"*辐射工兵是使用储存在防化服内致命毒剂作战的重型步兵。他们既可以向步兵喷洒毒素，也可以切换至粘液球模式，向车辆发射爆炸性的腐蚀酸液球。他们的喷雾还能清除敌方驻军。"
+	End
+
+// SovietDesolatorInfantry_FIRE
+	
+Name:SovietDesolatorInfantry_FIRE
+		"苏指——猩红动力装甲"
+	End
+	
+	Desc:SovietDesolatorInfantry_FIRE
+		"厚重的装甲保护着苏指，使他可以在战场上用喷火器和电浆炮大杀四方。"
+	End
+	
+	Type:SovietDesolatorInfantry_FIRE
+		"特种兵"
+	End
+	
+	Name:DesolatorFIREWeaponMode
+		"电浆炮模式"
+	End
+	
+	Desc:DesolatorFIREWeaponMode
+		"切换至发射能焚毁装甲与飞行器的电浆球。反装甲/对空"
+	End
+	
+	Name:DesolatorFIREWeaponModeOff
+		"烈焰喷射器模式"
+	End
+	
+	Desc:DesolatorFIREWeaponModeOff
+		"切换回烈焰喷射器，可以反驻军与一切地面单位。"
+	End
+	
+	DialogEvent:MSIn_DesolatorFIRE1
+		"*没错，苏指以前就是干这个的。"
+	End
+
+//Sovietcommadopower
+
+      NAME:PlayerPowersovietskill1
+		"伞兵空降"
+	End
+
+    TYPE:PlayerPowersovietskill1
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill1
+		"对伟大苏维埃的信仰和荣耀的追求使得这写年轻的步兵不惧死亡地赶到前线。"
+	End
+
+      NAME:PlayerPowersovietskill2
+		"空投载具"
+	End
+
+   TYPE:PlayerPowersovietskill2
+    "支援/空投 "
+	End
+
+DESC:PlayerPowersovietskill2
+		"钢铁洪流的一部分亦是钢铁洪流"
+	End
+
+      NAME:PlayerPowersovietskill3
+		"战术核弹头"
+	End
+
+   TYPE:PlayerPowersovietskill3
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowersovietskill3
+		"巨大的弹头将在产生强烈爆炸的同时污染这块土地，这里将寸草不生。"
+	End
+
+
+      NAME:PlayerPowersovietskill4
+		"喀秋莎火箭打击"
+	End
+
+   TYPE:PlayerPowersovietskill4
+    "空袭/范围伤害 "
+	End
+
+DESC:PlayerPowersovietskill4
+		"锁定范围内所有敌人，发射四轮集束火箭进行饱和式打击。"
+	End
+
+      NAME:PlayerPowersovietskill5
+		"生化死雨"
+	End
+
+   TYPE:PlayerPowersovietskill5
+    "持续范围伤害/DEBUFF "
+	End
+
+DESC:PlayerPowersovietskill5
+		"利用卫星与化学导弹人造化学雨云降下生化酸雨，这类酸液能够融化血肉腐蚀装甲与建筑，可以给一座城市带来毁灭。"
+	End
+
+
+
+MISSIONOBJ:ATTACK_POWER
+"摧毁电力中心"
+END
+
+MISSIONOBJ:RESUE_KUKOF
+"营救库可夫"
+END
+
+MISSIONOBJ:ATTACK_DISRUPTER
+"摧毁拦截塔"
+END
+
+MISSIONOBJ:XPRO_KUKOF
+"库可夫不能死亡"
+END
+
+MISSIONOBJ:KUKOF_RUN
+"前往机场逃离"
+END
+
+MISSIONOBJ:JUMP
+"利用牛蛙载具将部队送至哨所内部"
+END
+
+MISSIONOBJ:XPRO_HERO1
+"指挥官不能战死"
+END
+
+MISSIONOBJ:PRO_HERO2
+"娜塔莎不能战死"
+END
+
+SCRIPT: LASEROFF
+" 激光扫描："
+END
+
+SCRIPT: MEDKITCOUNT
+" 医疗箱数量："
+END
+
+SCRIPT: GETSKILL
+"拦截塔已被摧毁，可以召唤空中支援了"
+END
+
+MISSIONOBJ:XRescue_local_troops1
+"营救被关押的部队"
+END
+MISSIONOBJ:Rescue_local_troops2
+"营救被关押的部队"
+END
+MISSIONOBJ:Rescue_local_troops3
+"营救被关押的部队"
+END
+MISSIONOBJ:Rescue_local_troops4
+"营救被关押的部队"
+END
+MISSIONOBJ:Rescue_local_troops5
+"营救被关押的部队"
+END
+MISSIONOBJ:Rescue_local_troops6
+"营救被关押的部队"
+END
+MISSIONOBJ:Rescue_local_troops7
+"营救被关押的部队"
+END
+MISSIONOBJ:Rescue_local_troops8
+"营救被关押的部队"
+END
+MISSIONOBJ:Rescue_local_troops9
+"营救被关押的部队"
+END
+MISSIONOBJ:Rescue_local_troops10
+"营救被关押的部队"
+END
+MISSIONOBJ:Rescue_local_troops11
+"营救被关押的部队"
+END
+MISSIONOBJ:troops
+"营救被关押的部队"
+END
+
+SUBTITLE:EVA1
+"[0.0: 4.0]这次的行动既然您决定亲自披挂上阵，[4.0: 8.0]那么娜塔莎将在一旁辅助您。[8.0: 12.0]记住，哨所内部有大量守军和一座拦截塔，[12.0:16.0]只有摧毁拦截塔我们才能派遣空中支援。[16.0:20.0]在此之前请不要惹到他们的大部队。"
+END
+
+SUBTITLE:EVA2
+"[0.0: 4.0]检测到这里有我方大量被俘虏的部队，[4.0: 8.0]请您解救他们。"
+END
+
+SUBTITLE:EVAGRINDER
+"[0.0: 4.0]粉碎者：让我们碾碎他们！"
+END
+
+SUBTITLE:EVAROCKET
+"[0.0: 4.0]郁金香：感谢你的营救，我们会为你提供火力支援！"
+END
+
+SUBTITLE:EVAKUKOF
+"[0.0: 4.0]库可夫：谢天谢地，救援总算来了。[4.0: 8.0]库可夫：还愣着干什么，快带我离开这的鬼地方！"
+END
+
+SUBTITLE:EVAKUKOFRUN
+"[0.0: 4.0]库可夫：谢谢你小子，那么我就先走一步了。[4.0: 8.0]库可夫：祖国会铭记你，因为你救下了她的英雄！"
+END
+
